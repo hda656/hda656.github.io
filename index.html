@@ -34,7 +34,7 @@ button:focus-visible{outline:2px solid #f2d64b;outline-offset:2px}
    PICTURE: bức tranh hạt chảy tràn màn, không hộp nào che; khung tranh nét cọ cho từng dự án
    COLOUR and TYPE: xanh đêm của tranh, chữ ngà #f4efe2, vàng sao #f2d64b chỉ cho một chấm và một liên kết; Cormorant Garamond cho tiêu đề, Be Vietnam Pro cho chữ thường
    LAYOUT: tên góc trái, ba liên kết chữ góc phải, nhãn tranh góc dưới trái, hàng cảnh bằng chữ nhỏ ở đáy */
-:root{--night:#0b1026;--deep:#0e1533;--ink:#f4efe2;--mute:rgba(244,239,226,.7);--line:rgba(244,239,226,.16);--star:#f2d64b;--serif:'Cormorant Garamond',Georgia,serif}
+:root{--night:#0b1026;--deep:#0e1533;--ink:#f4efe2;--mute:rgba(244,239,226,.7);--line:rgba(244,239,226,.16);--star:#f2d64b;--serif:'Cormorant Garamond','Noto Serif','Times New Roman',serif}
 .top{position:fixed;top:0;left:0;right:0;max-width:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px clamp(16px,3vw,40px);z-index:5;pointer-events:none;text-shadow:0 1px 12px rgba(5,8,25,.95)}
 .top>*{pointer-events:auto}
 .brand{color:var(--ink);text-decoration:none}
@@ -108,7 +108,7 @@ dl.info dt{color:var(--mute);font-size:14px}dl.info dd{margin:0;font-size:15.5px
 .ab-list li{margin:8px 0}.credit2{margin-top:28px;font-size:13px;color:var(--mute)}
 @media(max-width:700px){
   .hero{bottom:70px}.hero .lead{font-size:14.5px}
-  .bar{left:0;right:0;width:auto;transform:none}.bar .modes{display:flex;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;padding:0 18px;gap:18px}.bar .modes::-webkit-scrollbar{display:none}
+  .bar{left:0;right:0;width:auto;transform:none}.bar .modes{display:flex;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;padding:0 40px 0 18px;gap:18px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 56px),transparent)}.bar .modes::-webkit-scrollbar{display:none}
   .bar button{flex:none;padding:0 1px;font-size:13.5px}.nav{gap:16px}button.lk{font-size:14px}
   .cs-head{grid-template-columns:minmax(0,1fr);gap:14px}.cs-head img{width:100%;max-width:360px}
   dl.info{grid-template-columns:minmax(0,1fr)}dl.info dd{margin-bottom:6px}
@@ -618,7 +618,7 @@ let r=Rw-dz,y;
   /* Toàn cảnh 360° trong làng: người xem đứng giữa phố làng, kéo để nhìn quanh, lăn chuột để phóng to; tự xoay chậm khi để yên */
   let pb=0,pT=0,yaw=0,pitch=0,pfov=62,pend=null;const panoFrom=new THREE.Vector3(),panoLook=new THREE.Vector3(),drag={on:false,x:0,y:0,sx:0,sy:0,moved:false,idle:0,tm:0};
   function goPano(){wOn=false;wV=0;if(mode==='pano'){pT=1;return mark('pano',0)}if(mode==='fly'){pend=goPano;return goStep(0)}
-    setMode('paint');panoFrom.copy(camera.position);panoLook.copy(paintLook);setMode('pano');pb=0;pT=1;yaw=ths;pitch=.18;status.textContent='toàn cảnh 360° trong làng';if(window.PF)PF.toast('Kéo để nhìn quanh · bấm vào khung tranh trên tường nhà để xem dự án',6000)}
+    setMode('paint');panoFrom.copy(camera.position);panoLook.copy(paintLook);setMode('pano');pb=0;pT=1;yaw=ths;pitch=.18;status.textContent='toàn cảnh 360° trong làng';if(window.PF)PF.toast(matchMedia('(pointer:coarse)').matches?'Vuốt để nhìn quanh · chạm vào khung tranh trên tường nhà để xem dự án':'Kéo để nhìn quanh · bấm vào khung tranh trên tường nhà để xem dự án',6000)}
   window.SN={walk:()=>goPano(),home:()=>goStep(0)};
   function goStep(i){wOn=false;wV=0;if(mode==='pano'){pT=0;pend=i?()=>goStep(i):null;mark(i?null:'paint',i);return}
     if(i===0){if(mode!=='fly')return setMode('paint');phA=phB=ph<FLY_DUR/2?0:FLY_DUR;phGo=true;status.textContent='trở về bức tranh';mark('paint',0);return}
