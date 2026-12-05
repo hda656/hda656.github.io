@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Portfolio · Đêm đầy sao</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: say mê, lộng lẫy, như đứng trước bức tranh thật trong bảo tàng lúc tắt đèn
+   IDEA: bức tranh là một dòng sông ánh sáng: hàng vạn hạt chảy cùng chiều theo từng mảng nét cọ, xoáy mây cuộn đều không ngừng
+   PICTURE: toàn màn hình là tranh bằng hạt đang chảy; chuột tạo xoáy, giữ thì hút thành lốc, thả thì bung rồi ghép lại
+   COLOUR and TYPE: xanh đêm #0b1026, màu hạt lấy từ chính tranh, điểm nhấn vàng chanh #f2d64b của các vì sao; Be Vietnam Pro
+   LAYOUT: canvas tràn màn, tiêu đề góc trên, thanh điều khiển nổi dưới đáy, ghi công tác giả góc phải */
+:root{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;overflow:hidden;background:#0b1026;color:#f4efe2;font:16px/1.5 "Be Vietnam Pro",system-ui,sans-serif}
+canvas{position:fixed;inset:0;width:100%;height:100%;touch-action:none;cursor:crosshair}
+header{position:fixed;top:0;left:0;padding:clamp(14px,2.6vw,30px);pointer-events:none;max-width:560px;text-shadow:0 2px 14px rgba(5,8,25,.8)}
+h1{margin:0;font-size:clamp(30px,4.2vw,48px);line-height:1.05;font-weight:900}
+header p{margin:6px 0 0;opacity:.85}
+#status{font-weight:600;color:#f2d64b}
+.bar{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);width:max-content;max-width:calc(100% - 20px);display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:10px;border-radius:20px;background:rgba(11,16,38,.78);backdrop-filter:blur(10px);border:1px solid rgba(244,239,226,.14)}
+button{white-space:nowrap;font:inherit;font-size:15px;font-weight:600;color:#f4efe2;background:rgba(255,255,255,.07);border:1px solid rgba(244,239,226,.2);border-radius:12px;min-height:44px;padding:0 14px;cursor:pointer}
+button.on{background:#f2d64b;color:#0b1026;border-color:#f2d64b}
+button:focus-visible{outline:2px solid #f2d64b;outline-offset:2px}
+.modes{display:flex;flex-wrap:nowrap;gap:8px;justify-content:center}
+@media(max-width:1250px){.modes{flex-wrap:wrap}}
+.hint{position:fixed;right:16px;top:16px;max-width:280px;text-align:right;font-size:14px;opacity:.85;pointer-events:none;text-shadow:0 2px 10px rgba(5,8,25,.9)}
+.short{display:none}@media(max-width:700px){.short{display:inline}}.credit{display:block;margin-top:6px;font-size:13px;opacity:.75}
+@media(max-width:700px){.hint{top:auto;bottom:190px;left:12px;right:12px;max-width:none;text-align:center;font-size:13px}.hint .long{display:none}.bar{width:calc(100% - 20px)}.modes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%}.modes button{padding:0 6px;font-size:14px}}
+
+/* ===== Lớp portfolio =====
+   VOICE: lặng, tinh tế, như tấm nhãn nhỏ cạnh một bức tranh trong phòng trưng bày lúc tối đèn
+   IDEA: trang là phòng tranh: bức tranh chiếm trọn tường, chữ chỉ là nhãn tranh; mỗi dự án là một khung treo trên tường nhà trong làng
+   PICTURE: bức tranh hạt chảy tràn màn, không hộp nào che; khung tranh nét cọ cho từng dự án
+   COLOUR and TYPE: xanh đêm của tranh, chữ ngà #f4efe2, vàng sao #f2d64b chỉ cho một chấm và một liên kết; Cormorant Garamond cho tiêu đề, Be Vietnam Pro cho chữ thường
+   LAYOUT: tên góc trái, ba liên kết chữ góc phải, nhãn tranh góc dưới trái, hàng cảnh bằng chữ nhỏ ở đáy */
+:root{--night:#0b1026;--deep:#0e1533;--ink:#f4efe2;--mute:rgba(244,239,226,.7);--line:rgba(244,239,226,.16);--star:#f2d64b;--serif:'Cormorant Garamond',Georgia,serif}
+.top{position:fixed;top:0;left:0;right:0;max-width:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px clamp(16px,3vw,40px);z-index:5;pointer-events:none;text-shadow:0 1px 12px rgba(5,8,25,.95)}
+.top>*{pointer-events:auto}
+.brand{color:var(--ink);text-decoration:none}
+.brand b{font-family:var(--serif);font-size:24px;font-weight:600;letter-spacing:.01em}
+.nav{display:flex;gap:clamp(14px,2.2vw,30px);flex-wrap:wrap;justify-content:flex-end}
+button.lk{background:none;border:0;border-radius:0;min-height:44px;padding:0 1px;color:var(--ink);font-size:15px;font-weight:400;opacity:.8;position:relative;text-shadow:inherit;transition:opacity .25s}
+button.lk::after{content:'';position:absolute;left:1px;right:1px;bottom:9px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .35s}
+button.lk:hover,button.lk:focus-visible{opacity:1}button.lk:hover::after,button.lk:focus-visible::after{transform:scaleX(1)}
+button.lk:focus-visible{outline:none}
+.hero{position:fixed;left:clamp(18px,4vw,64px);bottom:clamp(78px,11vh,116px);width:min(420px,calc(100% - 36px));z-index:4;text-shadow:0 1px 14px rgba(5,8,25,.95),0 0 2px rgba(5,8,25,.7);transition:opacity .6s,transform .6s;animation:rise 1.4s .5s backwards}
+.hero::before{content:'';position:absolute;inset:-110px -170px -70px -130px;z-index:-1;pointer-events:none;background:radial-gradient(closest-side,rgba(7,10,28,.6),rgba(7,10,28,0))}
+body:not([data-mode=paint]) .hero,body:not([data-mode=paint]) .cue{opacity:0;pointer-events:none;transform:translateY(8px)}
+.hero .role{margin:0 0 6px;font-size:13.5px;color:var(--star)}
+.hero h1{font-family:var(--serif);font-size:clamp(32px,3vw,44px);line-height:1.04;font-weight:500;margin:0;text-wrap:balance}
+.hero .lead{margin:10px 0 0;color:var(--mute);font-size:15px;line-height:1.55;max-width:40ch}
+.hero .meta{display:flex;flex-wrap:wrap;margin:12px 0 0;font-size:13px;color:var(--mute)}
+.hero .meta span+span::before{content:'·';margin:0 9px;opacity:.6}
+.hero .cta{display:flex;flex-wrap:wrap;gap:4px 24px;margin:8px 0 0}
+button.go{color:var(--star);opacity:1;font-weight:600}button.go i{font-style:normal;display:inline-block;margin-left:4px;transition:transform .3s}button.go:hover i{transform:translateX(4px)}
+.cue{position:fixed;right:clamp(18px,3vw,40px);bottom:26px;z-index:4;margin:0;display:flex;align-items:center;gap:10px;font-size:12.5px;color:var(--mute);text-shadow:0 1px 10px rgba(5,8,25,.95);transition:opacity .6s,transform .6s;animation:rise 1.4s 1.1s backwards}
+.cue span{position:relative;width:1px;height:30px;background:rgba(244,239,226,.25);overflow:hidden}
+.cue span::after{content:'';position:absolute;left:0;top:-12px;width:1px;height:12px;background:var(--star);animation:drip 2.4s ease-in-out infinite}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}}
+@keyframes drip{0%{top:-12px}70%,100%{top:30px}}
+.bar{background:none;border:0;backdrop-filter:none;padding:0;bottom:16px;border-radius:0}
+.bar .modes{gap:clamp(12px,1.7vw,24px);flex-wrap:nowrap}
+.bar button{background:none;border:0;border-radius:0;min-height:40px;padding:0 1px;font-size:13.5px;font-weight:400;color:var(--ink);opacity:.6;position:relative;text-shadow:0 1px 10px rgba(5,8,25,.95);transition:opacity .25s}
+.bar button:hover{opacity:1}.bar button.on{background:none;color:var(--ink);border:0;opacity:1}
+.bar button.on::after{content:'';position:absolute;left:50%;bottom:3px;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:var(--star);box-shadow:0 0 8px var(--star)}
+.bar button:focus-visible{outline:1px solid var(--star);outline-offset:4px}
+@media(max-width:1100px){.cue{display:none}}
+.tip{position:fixed;z-index:6;pointer-events:none;padding:8px 12px;border-radius:10px;background:rgba(11,16,38,.9);border:1px solid var(--star);font-size:14px;font-weight:600;opacity:0;transition:opacity .15s;max-width:260px}
+.tip.on{opacity:1}.tip small{display:block;font-weight:400;color:var(--mute);font-size:13px}
+.toast{position:fixed;left:50%;top:76px;transform:translate(-50%,-8px);z-index:6;padding:10px 16px;border-radius:12px;background:rgba(11,16,38,.9);border:1px solid var(--line);font-size:14px;opacity:0;transition:opacity .4s,transform .4s;pointer-events:none;width:max-content;max-width:calc(100% - 24px);text-align:center}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+body.lock canvas{pointer-events:none}
+.panel{position:fixed;inset:0;z-index:10;background:rgba(5,8,22,.66);backdrop-filter:blur(5px);overflow:auto;overscroll-behavior:contain}
+.panel[hidden]{display:none}
+.gal-in{max-width:1200px;margin:0 auto;padding:clamp(70px,8vw,96px) clamp(14px,3vw,32px) 120px}
+.ph{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:8px}
+.ph h2{font-family:var(--serif);font-weight:600;margin:0;font-size:clamp(30px,3.4vw,44px);line-height:1.05}
+.x{min-width:44px;font-size:22px;line-height:1}
+.gal-in h3{margin:28px 0 12px;font-size:18px;color:var(--mute);font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.card{display:flex;flex-direction:column;text-align:left;white-space:normal;padding:0;border-radius:16px;overflow:hidden;background:var(--deep);border:1px solid var(--line);min-height:0;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);border-color:var(--star)}
+.thumb{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:linear-gradient(160deg,#1c2a5c,#0c1430)}
+.card .t{padding:14px 16px 16px;display:flex;flex-direction:column;gap:4px}
+.card .t b{font-size:19px;line-height:1.2}.card .f{font-size:14px;color:var(--mute);font-weight:400}.card .m{font-size:14px;color:var(--star);font-weight:600}
+.card .d{font-size:14.5px;font-weight:400;color:var(--ink);opacity:.9;margin-top:4px}
+.sheet{position:absolute;top:0;right:0;bottom:0;width:min(780px,100%);overflow:auto;background:var(--deep);border-left:1px solid var(--line);padding:0 0 60px;overscroll-behavior:contain}
+.sh-top{position:sticky;top:0;z-index:2;display:flex;gap:8px;justify-content:space-between;align-items:center;padding:10px 14px;background:rgba(14,21,51,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.sh-top .pn{display:flex;gap:8px}
+.cs{padding:22px clamp(16px,3.4vw,40px)}
+.cs-head{display:grid;grid-template-columns:220px minmax(0,1fr);gap:20px;align-items:end}
+.cs-head img{width:220px;aspect-ratio:16/9;object-fit:cover;border-radius:10px;background:#1c2a5c}
+.cs .f{margin:0;color:var(--star);font-weight:600;font-size:14px}
+.cs h2{font-family:var(--serif);font-weight:600;margin:6px 0 0;font-size:clamp(28px,3.4vw,40px);line-height:1.05;text-wrap:balance}
+.cs .st{display:inline-block;margin-top:10px;font-size:13px;padding:3px 10px;border-radius:999px;border:1px solid var(--line);color:var(--mute)}
+.cs .hook{font-size:18px;line-height:1.6;margin:22px 0 0;padding:16px 18px;border-radius:14px;background:rgba(242,214,75,.07);border:1px solid rgba(242,214,75,.25)}
+.cs h3{margin:30px 0 10px;font-size:19px}
+.cs p,.cs li{font-size:16.5px;line-height:1.65;max-width:68ch}.cs strong{color:#fff3c4}
+.cs ol,.cs ul{padding-left:1.3em;margin:0}.cs li{margin:6px 0}
+dl.info{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr);gap:8px 16px;margin:0;padding:14px 16px;border-radius:14px;border:1px solid var(--line)}
+dl.info dt{color:var(--mute);font-size:14px}dl.info dd{margin:0;font-size:15.5px}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.links a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:12px;font-weight:600;text-decoration:none;color:var(--night);background:var(--star)}
+.links a.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.links .none{font-size:14px;color:var(--mute)}
+.about .sheet{width:min(680px,100%)}
+.ab-list li{margin:8px 0}.credit2{margin-top:28px;font-size:13px;color:var(--mute)}
+@media(max-width:700px){
+  .hero{bottom:70px}.hero .lead{font-size:14.5px}
+  .bar{left:0;right:0;width:auto;transform:none}.bar .modes{display:flex;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;padding:0 18px;gap:18px}.bar .modes::-webkit-scrollbar{display:none}
+  .bar button{flex:none;padding:0 1px;font-size:13.5px}.nav{gap:16px}button.lk{font-size:14px}
+  .cs-head{grid-template-columns:minmax(0,1fr);gap:14px}.cs-head img{width:100%;max-width:360px}
+  dl.info{grid-template-columns:minmax(0,1fr)}dl.info dd{margin-bottom:6px}
+}
+@media(max-height:640px){.hero .lead{display:none}}
+@media(prefers-reduced-motion:reduce){.hero,.cue,.card,.toast,.tip,button.lk::after{transition:none;animation:none}.cue span::after{animation:none}}
+</style></head><body>
+<canvas id="c" aria-label="Tranh Đêm đầy sao dựng bằng hạt đang chảy, tương tác bằng chuột"></canvas>
+<header class="top">
+  <a class="brand" href="#" id="brand"><b id="brandName">Portfolio</b></a>
+  <nav class="nav" aria-label="Điều hướng chính"><button type="button" class="lk" data-go="gal">Dự án</button><button type="button" class="lk" data-go="about">Về tôi</button></nav>
+</header>
+<section class="hero" aria-labelledby="heroT">
+  <p class="role">Product Designer</p>
+  <h1 id="heroT">Bốn case study dưới bầu trời sao</h1>
+  <p class="lead">Chatbot tuyển sinh, cấp phép bay drone và hai design system. Bắt đầu từ việc hiểu đúng bài toán, rồi mới vẽ.</p>
+  <p class="meta"><span>4 case study</span><span>700+ màn hình</span><span>1.007 biến design system</span></p>
+  <p class="cta"><button type="button" class="lk go" data-go="gal">Xem các dự án <i aria-hidden="true">→</i></button><button type="button" class="lk" data-go="walk">Dạo trong làng</button></p>
+</section>
+<p class="cue" aria-hidden="true"><span></span>Lăn để bay vào tranh</p>
+<div class="tip" id="tip" role="status" aria-live="polite"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="panel gal" id="gal" hidden role="dialog" aria-modal="true" aria-labelledby="galT">
+  <div class="gal-in">
+    <div class="ph"><h2 id="galT">Dự án</h2><button type="button" class="x" data-close aria-label="Đóng">×</button></div>
+    <h3>Hệ thống</h3><div class="grid" id="gSys"></div>
+    <h3>Design system</h3><div class="grid" id="gDs"></div>
+  </div>
+</div>
+<div class="panel case" id="case" hidden role="dialog" aria-modal="true" aria-labelledby="csT">
+  <div class="sheet">
+    <div class="sh-top"><button type="button" data-go="gal">← Tất cả dự án</button><div class="pn"><button type="button" id="prev" aria-label="Dự án trước">‹</button><button type="button" id="next" aria-label="Dự án sau">›</button><button type="button" class="x" data-close aria-label="Đóng">×</button></div></div>
+    <article class="cs" id="cs"></article>
+  </div>
+</div>
+<div class="panel about" id="about" hidden role="dialog" aria-modal="true" aria-labelledby="abT">
+  <div class="sheet">
+    <div class="sh-top"><span></span><button type="button" class="x" data-close aria-label="Đóng">×</button></div>
+    <article class="cs">
+      <p class="f">Về tôi</p>
+      <h2 id="abT">Product Designer, làm từ gốc bài toán tới từng màn hình</h2>
+      <p class="hook">Việc của tôi trải từ <strong>kiến trúc thông tin, luồng UX, giao diện</strong> tới <strong>design system</strong>, ở những lĩnh vực ít giống nhau, từ chatbot tuyển sinh tới thủ tục cấp phép bay drone.</p>
+      <h3>Cách tôi làm</h3>
+      <ul class="ab-list">
+        <li>Kiểm tra sản phẩm có đang làm đúng việc trước khi vẽ thêm màn hình.</li>
+        <li>Khi nhiều góp ý cùng chỉ về một chỗ, sửa ở gốc dữ liệu thay vì vá từng màn hình.</li>
+        <li>Nhận lại hệ thống cũ thì giữ phần đã giải đúng bài toán khó, không vẽ lại từ đầu.</li>
+        <li>Ghi mỗi quyết định cùng căn cứ của nó, để hàng trăm khung không mâu thuẫn nhau.</li>
+        <li>Design system cần đáng tin và dễ dùng hơn là độc đáo.</li>
+      </ul>
+      <h3>Số liệu từ các dự án</h3>
+      <dl class="info"><dt>Case study</dt><dd>2 hệ thống, 2 design system</dd><dt>Màn hình</dt><dd>Hơn 700 màn hình và khung giao diện</dd><dt>Design system</dt><dd>1.007 biến, 66 thành phần (F2 Design System)</dd><dt>Công cụ</dt><dd>Figma, FigJam, GitBook</dd></dl>
+      <div id="contact"></div>
+      <p class="credit2">Bối cảnh trang: bức The Starry Night (Vincent van Gogh, 1889), dựng lại bằng hàng vạn hạt nét cọ với Three.js. Lăn chuột để bay vào tranh, giữ chuột để hút các nét thành lốc.</p>
+    </article>
+  </div>
+</div>
+
+<div class="bar">
+  <div class="modes" id="modes"><button data-m="paint" class="on">Bức tranh</button><button data-s="1">Làng</button><button data-s="2">Tháp nhà thờ</button><button data-s="3">Xoáy mây</button><button data-s="4">Cây bách</button><button data-s="5">Bay trọn 360°</button><button data-m="pano">Dạo trong làng</button></div>
+</div>
+<script>
+{
+/* Thông tin cá nhân: điền vào đây để hiện tên ở góc trái và mục liên hệ trong "Về tôi" */
+const PROFILE={name:'',email:'',linkedin:'',behance:''};
+const RAW=[{"id":"micol","title":"Micol Management","desc":"Case study: thiết kế hơn 600 màn hình cho phần mềm quản lý phòng xét nghiệm y khoa, xử lý 11 góp ý của khách hàng và bàn giao cho đội phát triển.","hook":"Ở phần mềm bán hàng, sai một dòng dữ liệu thì mất một khách. Ở **phòng xét nghiệm y khoa**, sai một dòng có thể là sai kết quả của một người bệnh. Tôi thiết kế **hơn 600 màn hình** để mỗi ca xét nghiệm đều truy vết được, xử lý **11 góp ý của khách hàng**, và **bàn giao cho đội phát triển**.","ctx":"Micol giúp một đơn vị phân tích tế bào và phân tử theo dõi từng mẫu xét nghiệm từ lúc nhận tới lúc trả kết quả, đồng thời quản lý bán dịch vụ, khách hàng, nhân viên, kho và chi phí. Đây là dự án **khác ngành** với các sản phẩm giáo dục và doanh nghiệp còn lại.","rows":{"Vai trò của tôi":"Product Designer: kiến trúc thông tin, luồng UX, thiết kế UI, design system","Đội dự án":"2 lập trình viên front-end, 2 lập trình viên back-end, 2 product designer, 1 BA","Khách hàng":"MICOL, đơn vị phân tích tế bào và phân tử","Người dùng":"Quản trị, nhân viên xét nghiệm, nhân viên bán hàng, thủ kho, kế toán, khách truy cập website","Quy mô":"Hơn 600 màn hình quản trị, 17 khung website, 18 luồng thao tác","Trạng thái":"Đã bàn giao cho đội phát triển"},"dec":["Định vị đúng là phần mềm quản lý phòng xét nghiệm, có thêm bán hàng.","Mỗi ca xét nghiệm là một quy trình có người chịu trách nhiệm.","Nối xét nghiệm với bán hàng bằng dữ liệu dùng chung."],"res":"hơn 600 màn hình quản trị và website, 11 góp ý của khách hàng được xử lý, bản thiết kế **đã bàn giao cho đội phát triển**. Bộ tài liệu 8 nhóm chức năng, 30 chức năng con đi kèm.","less":["Chuyển ngành không phải là \"vẽ được dashboard cho mọi lĩnh vực\", mà là **nhận ra loại rủi ro riêng của lĩnh vực đó** và thiết kế cơ chế đối trọng cho đúng loại rủi ro ấy.","Khi nhiều góp ý cùng chỉ về một chỗ, hãy **sửa ở gốc dữ liệu** thay vì vá từng màn hình."],"gb":"https://design-system-coinbase-study-cas.gitbook.io/micol-management/","fg":"https://www.figma.com/design/8cnppcEnpwRc1ZRDV86c8V/Micol-Management--Copy-"},{"id":"mightyhrm","title":"MightyHRM","desc":"Case study: thiết kế hơn 350 màn hình cho công cụ cộng tác nội bộ trên máy tính và điện thoại, và gọi đúng tên sản phẩm trước khi vẽ thêm.","hook":"Tôi tách một sản phẩm quản lý trường học thành **công cụ cộng tác cho doanh nghiệp**, rồi thiết kế **hơn 350 màn hình** trên máy tính và điện thoại theo **24 luồng thao tác**. Việc quan trọng nhất tôi làm lại không phải là vẽ: tôi chỉ ra rằng sản phẩm tên HRM nhưng **marketing và thiết kế đang hứa hai thứ khác nhau**.","ctx":"MightyHRM được tách ra từ Maple Eduverse, sản phẩm quản lý trường học gốc của công ty, để bán cho doanh nghiệp nhỏ và vừa. Sản phẩm giúp nhân viên nhắn tin, gọi điện, chia sẻ tài liệu, hẹn lịch và theo dõi việc ở một chỗ.","rows":{"Vai trò của tôi":"Product Designer: kiến trúc thông tin, luồng UX, thiết kế UI","Người dùng":"Nhân viên, người quản lý kênh, khách bên ngoài đặt lịch hẹn","Nền tảng":"Ứng dụng máy tính, ứng dụng điện thoại, website công khai","Quy mô":"Hơn 350 màn hình sản phẩm (156 trên máy tính, 195 trên điện thoại), hơn 100 khung landing page, 24 luồng thao tác"},"dec":["Gọi đúng tên sản phẩm.","Không tự vẽ bảng lương và chấm công.","Một hành động chỉ có một cách làm."],"res":"hơn 350 màn hình sản phẩm trên hai nền tảng, 24 luồng thao tác, bộ UI kit riêng, và bộ tài liệu 6 nhóm chức năng, 39 chức năng con. Đội có một bản mô tả đúng sản phẩm đang là gì, cùng 18 câu hỏi cần chốt trước khi làm tiếp.","less":["khi tên sản phẩm, lời hứa marketing và bản thiết kế nói ba điều khác nhau, việc có giá trị nhất của người thiết kế là **chỉ ra khoảng lệch và buộc đội chọn hướng**, chứ không phải vẽ thêm màn hình để lấp nó."],"gb":"https://design-system-coinbase-study-cas.gitbook.io/hrm-mightyid/","fg":"https://www.figma.com/design/uZKUgSlzDahjsMUzRzslOi/HRM-MightyID-Public"},{"id":"maple-eduverse","title":"Maple Eduverse","desc":"Case study: nhận một hệ thống quản lý trường học đầy nợ thiết kế, sắp lại thành hơn 600 màn hình theo module và vai trò, giữ nguyên phần khó nhất đã làm đúng.","hook":"Tôi nhận một phần mềm quản lý trường học với **menu hơn 30 mục, hai bản hồ sơ học sinh và không có hệ màu chung**. Tôi không vẽ lại từ đầu. Tôi sắp lại toàn bộ thành **hơn 600 màn hình theo module và vai trò**, gộp các bản trùng lặp, và **giữ nguyên màn xếp thời khóa biểu** vì nó đã giải đúng bài toán khó nhất.","ctx":"Maple Eduverse (tên nội bộ Timetable MightyID) giúp một trường học vận hành cả năm học: xếp thời khóa biểu, quản lý lớp, giáo viên, học sinh, chấm điểm, học trực tuyến, thư viện và báo cáo. Đây là **sản phẩm gốc** của công ty. Sản phẩm MightyHRM sau này được tách ra từ chính hệ thống này.","rows":{"Vai trò của tôi":"Product Designer: kiến trúc thông tin, luồng UX, thiết kế UI","Người dùng":"Nhà trường, giáo viên, học sinh, phụ huynh, nhân viên","Nền tảng":"Web quản trị, cổng web cho giáo viên, học sinh và phụ huynh, một ứng dụng điện thoại cho mọi vai trò, website công khai","Quy mô":"Hơn 600 màn hình, 29 luồng thao tác, 9 nhóm chức năng, 43 chức năng con"},"dec":["Không vẽ lại màn xếp thời khóa biểu.","Gộp bản trùng lặp, không xóa mà đưa vào lưu trữ.","Biến \"gửi yêu cầu, chờ duyệt\" thành một mẫu dùng chung."],"res":"hơn 600 màn hình được sắp theo module và vai trò, 29 luồng thao tác, một tên thương hiệu thống nhất, và bộ tài liệu sản phẩm 9 nhóm chức năng, 43 trang chức năng con. Số mục menu hiện cùng lúc giảm từ hơn 30 xuống 4 nhóm.","less":["khi nhận lại một hệ thống cũ đang có giá trị, phản xạ \"vẽ lại từ đầu\" thường là sai lầm đắt nhất. Việc của người thiết kế là **xếp loại nợ thiết kế theo giá trị và độ khó**, bảo vệ phần đã giải đúng bài toán khó, và dồn sức vào chỗ rẻ mà tác động rộng."],"gb":"https://design-system-coinbase-study-cas.gitbook.io/timetable-mightyid/","fg":"https://www.figma.com/design/NRc9257YXdrbly76YAVSNL"},{"id":"bot-mightyid","title":"Bot MightyID","desc":"Case study: thiết kế hơn 300 màn hình cho chatbot tuyển sinh và CRM, đưa việc tạo chatbot từ biểu mẫu kỹ thuật về trình hướng dẫn cho người không biết code.","hook":"Trong bản nháp, nhân viên tư vấn tuyển sinh muốn tạo chatbot phải tự nhập **API Key và mã Assistant ID**. Tôi tách thành hai lớp: **trình hướng dẫn cho người dùng phổ thông**, và **cấu hình nâng cao** cho đội kỹ thuật. Cùng lúc, tôi thiết kế **hơn 300 màn hình** trên web và điện thoại theo **14 luồng thao tác**.","ctx":"Bot MightyID giúp **trung tâm đào tạo tìm và chăm sóc học viên mới**. Chatbot tự trả lời người hỏi trên Facebook, Zalo và website, kể cả ban đêm. Thông tin người quan tâm được gom về danh sách khách hàng tiềm năng (CRM) để nhân viên tư vấn liên hệ tiếp. Phụ huynh hay học viên cũ giới thiệu người mới thì được ghi nhận và nhận hoa hồng.","rows":{"Vai trò của tôi":"Product Designer: kiến trúc thông tin, luồng UX, thiết kế UI, design system","Khách hàng":"Trung tâm đào tạo, trường học","Người dùng":"Quản trị và nhân viên tư vấn, người giới thiệu, đội vận hành nền tảng (Super Admin)","Quy mô":"Hơn 300 màn hình (112 web quản trị, 171 điện thoại, 27 Super Admin), 14 luồng thao tác, 10 nhóm chức năng"},"dec":["Không xóa cách nào, mà tách thành hai lớp.","Dựng lại bộ giao diện, và đặt luật để nó không mòn nữa.","Thiết kế người giới thiệu thành một kênh tuyển sinh đo đếm được."],"res":"hơn 300 màn hình trên web và điện thoại, 14 luồng thao tác, UI kit cùng hệ với HRM, và bộ tài liệu 10 nhóm chức năng, 20 chức năng con. Việc tạo chatbot trở lại đúng tầm của người dùng không biết code.","less":["khi một công ty có nhiều sản phẩm trên cùng nền tảng, đừng chỉ chấm từng sản phẩm. Hãy **đặt chúng cạnh nhau**, vì những chỗ lệch thường chỉ hiện ra khi so sánh."],"gb":"https://design-system-coinbase-study-cas.gitbook.io/bot-mightyid/","fg":"https://www.figma.com/design/Uitg8oAs7y9DaJrYkD5XQQ"},{"id":"utm","title":"UTM và Hệ thống khai báo định danh","desc":"Case study: hai hệ thống đăng ký và cấp phép bay drone. Đưa mô hình sản phẩm về đúng luật, biến 7 tầng thẩm quyền, 2 mốc hạn nộp và 6 loại giấy tờ thành 6 câu hỏi người dân trả lời được, và đặc tả đủ 115 chức năng.","hook":"Một quy trình xin phép bay drone có **7 tầng thẩm quyền, 2 mốc hạn nộp và 6 loại giấy tờ**. Tôi thiết kế lại để người dân chỉ cần trả lời **6 câu hỏi** trên điện thoại, còn phần luật để hệ thống tự tính. Trước khi vẽ màn nào, tôi phải sửa một việc lớn hơn: bản nháp ban đầu **làm sai việc so với luật** ở bốn chỗ.\n\n\n**Tóm tắt trong 30 giây**\n\n* **Bài toán:** hai cơ quan, hai hệ thống, một dòng dữ liệu. Công an đăng ký phương tiện bay, quân đội cấp phép bay và giám sát chuyến bay.\n* **Tôi nhận:** 75 màn hình nháp, không có tài liệu tính năng.\n* **Tôi làm:** đọc luật, dựng lại mô hình sản phẩm, đặc tả 115 chức năng kèm 399 tiêu chí nghiệm thu, thiết kế hơn 400 khung giao diện.\n* **Kết quả chính:** mô hình sản phẩm khớp luật, mỗi quy tắc gắn với một điều khoản; người dân không phải học luật để nộp đúng hồ sơ.","ctx":"Flycam và drone ngày càng nhiều. Muốn bay hợp pháp cần hai việc do hai cơ quan làm: **đăng ký phương tiện** (Công an tỉnh) và **xin phép bay, rồi giám sát chuyến bay** (Bộ Chỉ huy quân sự tỉnh). Dự án thiết kế hai hệ thống cho hai việc đó và cách chúng nối với nhau.","rows":{"Vai trò của tôi":"Thiết kế sản phẩm: phân tích nghiệp vụ theo luật, kiến trúc thông tin, luồng, đặc tả và giao diện","Thời gian":"Tháng 11/2026","Người dùng":"Người dân và doanh nghiệp khai thác drone (dùng điện thoại và máy tính); cán bộ Công an và quân đội (dùng máy tính). Hơn 20 vai trò trong 5 nhóm","Quy mô":"2 hệ thống, 115 chức năng, hơn 400 khung giao diện cấp tỉnh, cộng phần chỉ xem cấp quốc gia","Trạng thái":"Giai đoạn thiết kế. Chưa lập trình, chưa thử với người dùng thật"},"dec":["UTM không tự đăng ký phương tiện.","Đình chỉ bay cần hai người.","Người dùng chỉ khai điều họ biết.","Dùng đúng chữ của luật, kể cả khi dài hơn.","Tách bản trình bày và bản vận hành.","Cán bộ dùng máy tính, người dân dùng cả điện thoại."],"res":"","less":["Trước khi sửa giao diện, hãy kiểm tra sản phẩm có đang làm đúng việc không. Bỏ 7 màn hình đáng giá hơn vẽ đẹp 7 màn hình.","Với thủ tục hành chính, việc của người thiết kế là **chuyển gánh nặng hiểu luật từ người dân sang hệ thống**.","Đọc toàn văn, đừng tin bản tóm tắt. Ba lỗi trong phân tích đầu của tôi chỉ lộ ra khi đọc lại từng điều khoản.","Ghi quyết định cùng căn cứ tốn thời gian lúc đầu, nhưng là thứ giúp hơn 400 khung không mâu thuẫn nhau."]},{"id":"f2-design-system","title":"F2 Design System","desc":"Case study: xây design system 1.007 biến và 66 thành phần mà mọi giá trị đều có nguồn gốc, để lập trình viên đọc là hiểu.","hook":"**1.007 biến thiết kế, 66 thành phần, và không một giá trị nào tự nghĩ ra.** Mọi màu, khoảng cách và tên gọi trong bộ này đều truy được về một nguồn có sẵn, và tên token trùng với tên lập trình viên đang dùng trong code.","ctx":"Design system là bộ quy tắc và bộ mảnh ghép giao diện dùng chung, giúp mọi màn hình trông đồng nhất, làm nhanh hơn, và khi đổi một màu thì cả sản phẩm đổi theo. F2 Design System là bộ như vậy, xây trong Figma để dùng cho sản phẩm thật, có tài liệu đi kèm.","rows":{"Vai trò của tôi":"Xây dựng hệ thống biến và thư viện thành phần trong Figma, viết tài liệu","Nền tảng":"Figma","Dựa trên":"shadcn/ui (thư viện thành phần), Radix Colors (bảng màu), IBM Carbon (cách đặt tên màu theo công dụng)","Quy mô":"810 biến mới trong 12 nhóm, cộng 197 biến giữ lại từ bộ mẫu gốc (tổng 1.007); 66 thành phần trong 10 nhóm"},"dec":["Ba tầng màu, không gõ giá trị cứng.","Đặt tên theo cách lập trình viên đã quen.","Giữ đúng thực tế thay vì làm tròn."],"res":"1.007 biến, 66 thành phần, 66 trang tài liệu thành phần cùng các trang nền tảng và quy chuẩn. Mọi giá trị đều có nguồn gốc rõ ràng.","less":["Một design system tốt **không cần độc đáo**, cần **đáng tin và dễ dùng**. Mượn có ghi nguồn từ hệ thống đã được kiểm chứng tốt hơn tự sáng tác.","Quy chuẩn thêm thành phần mới quan trọng ngang với bản thân các thành phần, vì nó quyết định hệ thống có mòn dần hay không."],"gb":"https://design-system-coinbase-study-cas.gitbook.io/f2tech-asian/","fg":"https://www.figma.com/design/tGnzWPRyNo7KwzVx1joYsw/F2-Design-Systems?node-id=5984-59776\\&t=BCx1My3NzPdfkM5P-1"},{"id":"coinbase-study-case","title":"Design System Coinbase (Study case)","desc":"Case study: tự phân tích ngược design system của ứng dụng Coinbase theo Atomic Design, và chỉ ra 5 lỗi giao diện có thể làm người dùng mất tiền.","hook":"Trong một ứng dụng mua bán tiền mã hóa, **nút Mua và nút Bán trông giống hệt nhau**. Bấm nhầm là mất tiền thật. Bài nghiên cứu này dựng lại bộ quy tắc giao diện của Coinbase từ ảnh màn hình, rồi dùng chính bộ quy tắc đó để tìm ra những chỗ như vậy.","ctx":"Coinbase là một ứng dụng mua bán tiền mã hóa lớn. Đây là **bài nghiên cứu cá nhân với mục đích học tập**, không dùng cho mục đích thương mại và không liên quan tới công ty Coinbase.","rows":{"Vai trò của tôi":"Tự thực hiện toàn bộ: phân tích, dựng lại trong Figma, viết tài liệu","Đối tượng":"Giao diện ứng dụng và website Coinbase","Nguồn ảnh":"Mobbin.com, nên một số lỗi có thể đã được sửa trên ứng dụng thật","Phương pháp":"Atomic Design","Quy mô":"7 nhóm thành phần, 29 thành phần, 5 lỗi giao diện được phân tích"},"dec":["Dùng Atomic Design thay vì liệt kê thành phần theo màn hình.","Đặt tên mỗi thành phần theo ba phần: đối tượng, nhóm, biến thể.","Ghi rõ giới hạn của bài nghiên cứu."],"res":"một bộ tài liệu gồm 3 trang tổng quan, 3 trang nền tảng, 7 nhóm thành phần và 29 thành phần, kèm file Figma.","less":["Design system không chỉ là thư viện mảnh ghép. Nó là **thước đo**: khi có quy tắc rõ, chỗ nào phá quy tắc sẽ tự lộ ra.","Với sản phẩm tài chính, **hai hành động trái ngược nhau không bao giờ được trông giống nhau**."],"gb":"https://design-system-coinbase-study-cas.gitbook.io/design-system-coinbase-study-case"}];
+/* Lĩnh vực, trạng thái, nhóm, con số chính và đoạn tranh (chỉ số trong danh sách đoạn cắt của khung tranh) cho từng dự án */
+const META={
+  'micol':{f:'Xét nghiệm y khoa',s:'Đã bàn giao cho đội phát triển',g:'sys',m:'Hơn 600 màn hình · 18 luồng',c:0},
+  'mightyhrm':{f:'Cộng tác nội bộ doanh nghiệp',s:'Tài liệu đã hoàn thiện',g:'sys',m:'Hơn 350 màn hình · 24 luồng',c:6},
+  'maple-eduverse':{f:'Quản lý trường học',s:'Tài liệu đã hoàn thiện',g:'sys',m:'Hơn 600 màn hình · 29 luồng',c:5},
+  'bot-mightyid':{f:'Chatbot tuyển sinh và CRM',s:'Tài liệu đã hoàn thiện',g:'sys',m:'Hơn 300 màn hình · 14 luồng',c:2,d:'Người không biết code tự tạo được chatbot tuyển sinh.'},
+  'utm':{f:'Đăng ký và cấp phép bay drone',s:'Giai đoạn thiết kế',g:'sys',m:'115 chức năng · hơn 400 khung',c:1,d:'Thủ tục cấp phép bay drone gọn lại còn 6 câu hỏi người dân trả lời được.',
+    res:'115 chức năng có mã, vai trò và căn cứ; 399 tiêu chí nghiệm thu; 131 câu hỏi mở đã chốt, mỗi câu ghi căn cứ; hơn 400 khung giao diện cấp tỉnh; 4 chỗ lệch luật của bản nháp đã sửa. Một bảng luật phức tạp trở thành 6 câu hỏi người dân trả lời được. Dự án chưa thử với người dùng thật nên chưa có con số về hiệu quả sử dụng.'},
+  'f2-design-system':{f:'Design system cho sản phẩm thật',s:'',g:'ds',m:'1.007 biến · 66 thành phần',c:7,d:'Lập trình viên đọc là hiểu, mọi giá trị đều có nguồn gốc.'},
+  'coinbase-study-case':{f:'Bài nghiên cứu cá nhân',s:'Study case, không thương mại',g:'ds',m:'29 thành phần · 5 lỗi giao diện',c:3,d:'Tìm ra 5 lỗi giao diện có thể làm người dùng mất tiền.'}};
+/* Dự án đang ẩn khỏi trang (vẫn giữ trong projects.json): bỏ id khỏi danh sách này để hiện lại */
+const HIDE=['micol','mightyhrm','maple-eduverse'];
+const P=RAW.filter(p=>!HIDE.includes(p.id)).map(p=>{const m=META[p.id]||{};let hook=p.hook.split('**Tóm tắt')[0].trim();
+  return {...p,...m,hook,res:m.res||p.res,desc:m.d||p.desc.replace(/^Case study:\s*/,'').replace(/^./,c=>c.toUpperCase())}});
+const byId=Object.fromEntries(P.map(p=>[p.id,p])),cropMap={};P.forEach(p=>cropMap[p.c]=p.id);
+const $=s=>document.querySelector(s),esc=t=>String(t==null?'':t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const md=t=>esc(t).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>');
+const thumbs={};
+const card=p=>`<button type="button" class="card" data-open="${esc(p.id)}"><img class="thumb" alt="" data-th="${esc(p.id)}"${thumbs[p.id]?` src="${thumbs[p.id]}"`:''}><span class="t"><b>${esc(p.title)}</b><span class="f">${esc(p.f)}</span><span class="m">${esc(p.m)}</span><span class="d">${esc(p.desc)}</span></span></button>`;
+$('#gSys').innerHTML=P.filter(p=>p.g==='sys').map(card).join('');$('#gDs').innerHTML=P.filter(p=>p.g==='ds').map(card).join('');
+if(PROFILE.name){$('#brandName').textContent=PROFILE.name;document.title=PROFILE.name+' · Portfolio'}
+{const c=[];if(PROFILE.email)c.push(`<dt>Email</dt><dd>${esc(PROFILE.email)}</dd>`);for(const k of['linkedin','behance'])if(PROFILE[k])c.push(`<dt>${k==='linkedin'?'LinkedIn':'Behance'}</dt><dd><a href="${esc(PROFILE[k])}" target="_blank" rel="noopener">${esc(PROFILE[k])}</a></dd>`);
+ if(c.length)$('#contact').innerHTML='<h3>Liên hệ</h3><dl class="info">'+c.join('')+'</dl>'}
+let cur=null,lastFocus=null;
+const caseHTML=p=>{const rows=Object.entries(p.rows||{}).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${md(v)}</dd>`).join('');
+  const links=[p.gb?`<a href="${esc(p.gb)}" target="_blank" rel="noopener">Đọc tài liệu đầy đủ trên GitBook</a>`:'',p.fg?`<a class="alt" href="${esc(p.fg)}" target="_blank" rel="noopener">Mở file thiết kế Figma</a>`:''].join('');
+  return `<div class="cs-head"><img alt="" data-th="${esc(p.id)}"${thumbs[p.id]?` src="${thumbs[p.id]}"`:''}><div><p class="f">${esc(p.f)}</p><h2 id="csT">${esc(p.title)}</h2>${p.s?`<span class="st">${esc(p.s)}</span>`:''}</div></div>
+  <p class="hook">${md(p.hook)}</p>
+  <h3>Bối cảnh và vai trò</h3><p>${md(p.ctx)}</p><dl class="info">${rows}</dl>
+  ${p.dec&&p.dec.length?`<h3>Quyết định khó</h3><ol>${p.dec.map(d=>`<li>${md(d)}</li>`).join('')}</ol>`:''}
+  ${p.res?`<h3>Kết quả</h3><p>${md(p.res.replace(/^./,c=>c.toUpperCase()))}</p>`:''}
+  ${p.less&&p.less.length?`<h3>Bài học</h3><ul>${p.less.map(d=>`<li>${md(d.replace(/^./,c=>c.toUpperCase()))}</li>`).join('')}</ul>`:''}
+  <div class="links">${links||'<span class="none">Tài liệu đầy đủ của dự án này chưa công khai.</span>'}</div>`}
+const show=id=>{for(const el of document.querySelectorAll('.panel'))el.hidden=el.id!==id;document.body.classList.toggle('lock',!!id);
+  if(id){const el=$('#'+id);(el.querySelector('[data-close]')||el).focus({preventScroll:true});if(el.querySelector('.sheet'))el.querySelector('.sheet').scrollTop=0;else el.scrollTop=0}}
+const route=()=>{const h=decodeURIComponent(location.hash.slice(1));
+  if(h==='du-an'){show('gal');return}if(h==='ve-toi'){show('about');return}
+  if(byId[h]){cur=h;$('#cs').innerHTML=caseHTML(byId[h]);show('case');return}show(null)}
+const go=h=>{if(!document.querySelector('.panel:not([hidden])'))lastFocus=document.activeElement;if(location.hash.slice(1)===h)route();else location.hash=h}
+const closeP=()=>{try{history.replaceState(null,'',location.pathname+location.search)}catch(e){location.hash=''}show(null);if(lastFocus&&lastFocus.focus)lastFocus.focus({preventScroll:true})}
+addEventListener('hashchange',route);
+document.addEventListener('click',e=>{const t=e.target.closest('[data-open],[data-go],[data-close]');if(!t)return;
+  if(t.dataset.open)return go(t.dataset.open);if(t.hasAttribute('data-close'))return closeP();
+  const g=t.dataset.go;if(g==='gal')go('du-an');else if(g==='about')go('ve-toi');else if(g==="walk"){closeP();if(window.SN)SN.walk()}});
+$('#brand').addEventListener('click',e=>{e.preventDefault();closeP();if(window.SN)SN.home()});
+for(const el of document.querySelectorAll('.panel'))el.addEventListener('click',e=>{if(e.target===el)closeP()});
+const step=d=>{const i=P.findIndex(p=>p.id===cur);go(P[(i+d+P.length)%P.length].id)};$('#prev').onclick=()=>step(-1);$('#next').onclick=()=>step(1);
+addEventListener('keydown',e=>{if(e.key==='Escape'&&document.body.classList.contains("lock"))closeP();
+  if(!$('#case').hidden&&(e.key==='ArrowLeft'||e.key==='ArrowRight'))step(e.key==='ArrowLeft'?-1:1)});
+let tt=0;const tip=$('#tip'),toast=$('#toast'),cvs=$('#c');
+/* Cầu nối với cảnh 3D: dự án theo đoạn tranh của khung, ảnh khung cho thẻ, chú thích khi rê chuột lên khung, thông báo ngắn */
+window.PF={ids:P.map(p=>p.id),crops:P.map(p=>p.c),
+  cropPid:c=>cropMap[c]||P[c%P.length].id,
+  setThumb(id,url){thumbs[id]=url;for(const im of document.querySelectorAll(`img[data-th="${id}"]`))im.src=url},
+  open:id=>go(id),
+  hover(id,x,y){if(!id){tip.classList.remove('on');cvs.style.cursor='';return}const p=byId[id];tip.innerHTML=`${esc(p.title)}<small>${esc(p.f)} · bấm để xem</small>`;
+    tip.style.left=Math.min(innerWidth-270,x+16)+'px';tip.style.top=(y+18)+'px';tip.classList.add('on');cvs.style.cursor='pointer'},
+  toast(t,ms){toast.textContent=t;toast.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('on'),ms||4500)}};
+document.body.dataset.mode='paint';route();
+}
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+{
+const status={textContent:''},cv=document.getElementById('c');
+const PW=1600,FOV=40,mobile=innerWidth<700,C=mobile?200:300;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const img=new Image();
+const img2=new Image();let nLoad=0;
+const go=()=>{if(++nLoad===2)init()};
+img.onload=go;img2.onload=go;img2.onerror=()=>{status.textContent='không tải được tranh'};
+img.onerror=()=>{status.textContent='không tải được tranh'};
+img.src='dem-day-sao-2.jpg';img2.src='dem-day-sao-rong.jpg';
+function blur(a,w,h){const t=new Float32Array(a.length);for(let p=0;p<2;p++){
+  for(let y=0;y<h;y++){let s=0;for(let x=-2;x<w;x++){if(x+2<w)s+=a[y*w+x+2];if(x-3>=0)s-=a[y*w+x-3];if(x>=0)t[y*w+x]=s/5}}
+  for(let x=0;x<w;x++){let s=0;for(let y=-2;y<h;y++){if(y+2<h)s+=t[(y+2)*w+x];if(y-3>=0)s-=t[(y-3)*w+x];if(y>=0)a[y*w+x]=s/5}}}}
+function init(){
+  const R=Math.round(C*img.height/img.width),PH=PW*img.height/img.width,sw=C*2,sh=R*2,G=sw*sh;
+  const sc=document.createElement('canvas');sc.width=sw;sc.height=sh;const sx=sc.getContext('2d',{willReadFrequently:true});sx.drawImage(img,0,0,sw,sh);
+  const D=sx.getImageData(0,0,sw,sh).data,L=new Float32Array(G);
+  /* Giữ đúng màu gốc của tranh, không chỉnh độ bão hòa hay tương phản */
+  for(let i=0;i<G;i++)L[i]=(D[i*4]*.299+D[i*4+1]*.587+D[i*4+2]*.114)/255;
+  /* màu nền lộ ra giữa các nét: xanh đậm lấy từ chính những nét tối nhất trên bầu trời của tranh */
+  let BGC;{let sl=0,n0=0;const top=(sw*sh*.6)|0;for(let i=0;i<top;i++){sl+=L[i];n0++}const th=sl/n0*.72;let r=0,g=0,b=0,n=0;for(let i=0;i<top;i++)if(L[i]<th){r+=D[i*4];g+=D[i*4+1];b+=D[i*4+2];n++}
+   BGC=n?[r/n,g/n,b/n]:[11,16,38];const cs="rgb("+BGC.map(v=>v|0).join(",")+")";document.documentElement.style.background=cs;document.body.style.background=cs}
+  const Jxx=new Float32Array(G),Jxy=new Float32Array(G),Jyy=new Float32Array(G);
+  for(let y=1;y<sh-1;y++)for(let x=1;x<sw-1;x++){const i=y*sw+x,gx=L[i+1]-L[i-1],gy=L[i+sw]-L[i-sw];Jxx[i]=gx*gx;Jxy[i]=gx*gy;Jyy[i]=gy*gy}
+  blur(Jxx,sw,sh);blur(Jxy,sw,sh);blur(Jyy,sw,sh);
+  /* Trường dòng chảy: hướng nét cọ, ép về một chiều chung.
+     Tâm xoáy (u, v, bán kính theo chiều cao, chiều quay): xoáy lớn, xoáy nhỏ, trăng, các vì sao. Quay theo chiều kim đồng hồ. */
+  const VX=[[.5,.33,.17,1],[.665,.47,.12,1],[.9,.17,.13,1],[.355,.53,.075,1],[.13,.48,.05,1],[.235,.17,.055,1],[.705,.23,.055,1],[.1,.04,.05,1],[.345,.035,.045,1],[.6,.07,.045,1],[.325,.33,.04,1],[.045,.45,.04,1],[.415,.06,.035,1],[.23,.025,.035,1]];
+  const FX=new Float32Array(G),FY=new Float32Array(G),Z=new Float32Array(G),SP=new Float32Array(G);
+  /* Vùng cây bách: tách theo màu rồi làm mượt mép, để hạt của cây chỉ chảy trong cây */
+  const CYm=new Float32Array(G);for(let i=0;i<G;i++){const u=(i%sw)/sw;CYm[i]=u>.1&&u<.47&&L[i]<.3&&D[i*4+2]-D[i*4]<46?1:0}
+  blur(CYm,sw,sh);blur(CYm,sw,sh);
+  const CY=new Uint8Array(G);for(let i=0;i<G;i++)CY[i]=CYm[i]>.5?1:0;
+  for(let y=0;y<sh;y++)for(let x=0;x<sw;x++){
+    const i=y*sw+x,u=x/sw,v=y/sh,l=L[i],cyp=CY[i]===1;
+    Z[i]=cyp?90:v>.76?35:v>.6?14:0;
+    let rx,ry,wv=0;if(cyp){rx=0;ry=-1}else if(v>.6){rx=1;ry=-.05}else{rx=1;ry=.12}
+    if(!cyp)for(const[cu,cv,cr,s]of VX){const dx=(u-cu)*sw,dy=(v-cv)*sh,rr=cr*sh,d2=dx*dx+dy*dy,w=Math.exp(-d2/(rr*rr))*6,d=Math.sqrt(d2)+1e-3;rx+=-dy/d*w*s;ry+=dx/d*w*s;wv+=w}
+    const rl=Math.hypot(rx,ry)||1;rx/=rl;ry/=rl;
+    const jxx=Jxx[i],jxy=Jxy[i],jyy=Jyy[i],coh=Math.sqrt((jxx-jyy)**2+4*jxy*jxy)/(jxx+jyy+1e-6);
+    const a=.5*Math.atan2(2*jxy,jxx-jyy)+Math.PI/2;let ax=Math.cos(a),ay=Math.sin(a);if(ax*rx+ay*ry<0){ax=-ax;ay=-ay}
+    const k=coh*.85*(1-Math.min(.55,wv/5));FX[i]=ax*k+rx*(1-k);FY[i]=ay*k+ry*(1-k);
+    SP[i]=(cyp?.55:v>.6?.35:.85)*(.7+.6*l);
+  }
+  blur(FX,sw,sh);blur(FY,sw,sh);blur(FX,sw,sh);blur(FY,sw,sh);
+  for(let i=0;i<G;i++){const l=Math.hypot(FX[i],FY[i])||1;FX[i]/=l;FY[i]/=l}
+  const FA=new Int16Array(G);for(let i=0;i<G;i++)FA[i]=Math.round(Math.atan2(FY[i],FX[i])/Math.PI*32767);
+  /* làm mượt độ sâu mà không để khối cây lan sang trời bên cạnh (khi cây tách ra, nền sau cây phải nằm cùng mặt vách) */
+  {const Zc=Z.slice();for(let i=0;i<G;i++)if(CY[i]){const v=(i/sw|0)/sh;Z[i]=v>.76?35:v>.6?14:0}blur(Z,sw,sh);blur(Z,sw,sh);for(let i=0;i<G;i++)if(CY[i])Z[i]=Zc[i]}
+  const CHS=new Int32Array(G).fill(-1);for(let y=0;y<sh;y++)for(let x=0;x<sw;x++){const u=x/sw,v=y/sh;if(u>.535&&u<.612&&v>.47&&v<.84)CHS[y*sw+x]=y*sw+x-Math.round(.09*sw)}
+  const grpIdx=[[],[]];for(let i=0;i<G;i++)grpIdx[CY[i]].push(i);
+  /* Không gian bay 360°: tranh dán quanh vách tròn 120° phía trước, phần còn lại là phần vẽ thêm của ảnh khổ rộng; làng trải thành mặt đất phẳng tới tận gốc cây bách; cây bách đứng riêng thành khối như ngọn lửa */
+  const Rw=1400,ANG=Math.PI*2/3,Ww=ANG*Rw,Hw=Ww*sh/sw,vb=.8,wp=[0,0,0];
+  function wallP(u,v,back,dz){return wallA((u-.5)*ANG,v,dz)}
+  /* Toàn cảnh: mắt người xem cao GD trên mặt đất; dãy đồi dựng thành vách quanh chân trời cao tới HH; trời là mái vòm phía trên, càng lên cao càng xoắn (TWK) nên các vệt trời cuộn lại thành một cơn lốc trên đỉnh đầu */
+  let DOME=false;const VH=.6,GD=-60,HH=300,TWK=2.6;
+  function wallA(th,v,dz){if(DOME){let r=Rw-dz,x,y,h;
+      if(v<VH){const sE=(VH-v)/VH,el=sE*1.5708;h=Math.cos(el)*r;y=Math.sin(el)*r+HH;th+=TWK*sE*sE}
+      else{const q=(v-VH)/(1-VH);if(q<.35){y=HH-(HH-GD)*q/.35;h=r}else{y=GD;h=r*(1-.97*(q-.35)/.65)}}
+      wp[0]=Math.sin(th)*h;wp[1]=y;wp[2]=-Math.cos(th)*h;return wp}
+let r=Rw-dz,y;
+    if(v>vb){const q=(v-vb)/(1-vb);r*=1-.96*Math.pow(q,1.25);y=(.5-vb)*Hw-q*55}else y=(.5-v)*Hw;
+    wp[0]=Math.sin(th)*r;wp[1]=y;wp[2]=-Math.cos(th)*r;return wp}
+  const rmin=new Float32Array(sh).fill(sw),rmax=new Float32Array(sh).fill(0);let cuS=0,cuN=0;
+  for(let y=0;y<sh;y++)for(let x=0;x<sw;x++)if(CY[y*sw+x]){if(x<rmin[y])rmin[y]=x;if(x+1>rmax[y])rmax[y]=x+1;cuS+=x;cuN++}
+  const cu=cuN?cuS/cuN/sw:.25,thc=(cu-.5)*ANG,dX=Math.sin(thc),dZ=-Math.cos(thc),Cc={x:dX*Rw*.45,z:dZ*Rw*.45},rgX=-dZ,rgZ=dX,fwX=-dX,fwZ=-dZ;
+  /* Bầu trời 3D: trăng và các vì sao phồng thành khối cầu, hai xoáy mây nhô ra như phễu lốc, nét sáng nổi lên trước nét tối (đơn vị: thế giới bay 360°) */
+  const SKZ=new Float32Array(G),cw=Ww/sw;
+  for(let y=0;y<sh;y++)for(let x=0;x<sw;x++){const i=y*sw+x,v=y/sh;if(CY[i]||v>.64)continue;
+    let z=Math.max(0,L[i]-.35)*110*Math.min(1,Math.max(0,(.64-v)/.12));
+    for(let c=0;c<VX.length;c++){const vu=VX[c][0],vv=VX[c][1],funnel=c<2,rr=VX[c][2]*sh*(funnel?1.1:1.3),dx=x-vu*sw,dy=y-vv*sh,d=Math.sqrt(dx*dx+dy*dy);
+      if(d<rr){const q=d/rr;z=Math.max(z,(funnel?Math.pow(1-q,1.4)*.9:Math.sqrt(1-q*q)*.8)*rr*cw)}}
+    SKZ[i]=z}
+  blur(SKZ,sw,sh);
+  /* Ảnh khổ rộng (dem-day-sao-rong.jpg, tạo bằng tao-anh-rong.js): tranh ở giữa, hai bên mỗi bên rộng bằng một bức, ghép từ chính nét cọ của tranh.
+     Hạt hai bên lấy màu và dòng chảy từ ảnh này, nên tranh kín bề ngang mà không bị kéo giãn hay soi gương lặp lại. */
+  const EW=sw*3,EG=EW*sh,ecv=document.createElement('canvas');ecv.width=EW;ecv.height=sh;const ecx=ecv.getContext('2d',{willReadFrequently:true});ecx.drawImage(img2,0,0,EW,sh);
+  const ED=ecx.getImageData(0,0,EW,sh).data,EL=new Float32Array(EG);
+  for(let i=0;i<EG;i++)EL[i]=(ED[i*4]*.299+ED[i*4+1]*.587+ED[i*4+2]*.114)/255;
+  const Exx=new Float32Array(EG),Exy=new Float32Array(EG),Eyy=new Float32Array(EG);
+  for(let y=1;y<sh-1;y++)for(let x=1;x<EW-1;x++){const i=y*EW+x,gx=EL[i+1]-EL[i-1],gy=EL[i+EW]-EL[i-EW];Exx[i]=gx*gx;Exy[i]=gx*gy;Eyy[i]=gy*gy}
+  blur(Exx,EW,sh);blur(Exy,EW,sh);blur(Eyy,EW,sh);
+  /* Tâm xoáy trên ảnh rộng: các xoáy của tranh (dời vào giữa), xoáy lớn trên trời và xoáy nhẹ ở đồi/mặt đất hai bên (số cuối là độ mạnh), rồi các vì sao đã điểm thêm hai bên */
+  const EVX=VX.map(q=>[(q[0]+1)/3,q[1],q[2],q[3]]).concat([[.1,.3,.12,1],[.235,.2,.08,1],[.84,.24,.12,1],[.93,.17,.07,1],[.05,.7,.07,.6],[.2,.78,.09,.6],[.28,.66,.06,.6],[.72,.74,.08,.6],[.8,.66,.06,.6],[.95,.8,.09,.6],[.0733,.13,.055],[.1833,.33,.045],[.2667,.1,.04],[.7667,.3,.045],[.8667,.09,.055],[.9533,.36,.04],[.1333,.05,.035],[.7067,.06,.035],[.0233,.27,.04],[.12,.22,.035],[.2267,.22,.055],[.3067,.25,.045],[.2833,.4,.04],[.15,.38,.035]].map(q=>[q[0],q[1],q[2],q[3]||1]));
+  const EFX=new Float32Array(EG),EFY=new Float32Array(EG),EZ=new Float32Array(EG),ESP=new Float32Array(EG),ESKZ=new Float32Array(EG);
+  for(let y=0;y<sh;y++)for(let x=0;x<EW;x++){const i=y*EW+x,u=x/EW,v=y/sh,l=EL[i];
+    EZ[i]=v>.76?35:v>.6?14:0;let rx,ry,wv=0;if(v>.6){rx=1;ry=-.05}else{rx=1;ry=.12}
+    for(const[cu,cv,cr,sg]of EVX){const dx=(u-cu)*EW,dy=(v-cv)*sh;if(dx>cr*sh*3||dx<-cr*sh*3)continue;const rr=cr*sh,d2=dx*dx+dy*dy,w=Math.exp(-d2/(rr*rr))*6,d=Math.sqrt(d2)+1e-3;rx+=-dy/d*w*sg;ry+=dx/d*w*sg;wv+=w}
+    const rl=Math.hypot(rx,ry)||1;rx/=rl;ry/=rl;
+    const jxx=Exx[i],jxy=Exy[i],jyy=Eyy[i],coh=Math.sqrt((jxx-jyy)**2+4*jxy*jxy)/(jxx+jyy+1e-6);
+    const a=.5*Math.atan2(2*jxy,jxx-jyy)+Math.PI/2;let ax=Math.cos(a),ay=Math.sin(a);if(ax*rx+ay*ry<0){ax=-ax;ay=-ay}
+    const k=coh*.85*(1-Math.min(.55,wv/5));EFX[i]=ax*k+rx*(1-k);EFY[i]=ay*k+ry*(1-k);ESP[i]=(v>.6?.35:.85)*(.7+.6*l);
+    if(v<=.64){let z=Math.max(0,l-.35)*110*Math.min(1,Math.max(0,(.64-v)/.12));
+      for(let c=0;c<EVX.length;c++){const funnel=c<2,rr=EVX[c][2]*sh*(funnel?1.1:1.3),dx=x-EVX[c][0]*EW,dy=y-EVX[c][1]*sh;if(dx>rr||dx<-rr)continue;const d=Math.sqrt(dx*dx+dy*dy);
+        if(d<rr){const q=d/rr;z=Math.max(z,(funnel?Math.pow(1-q,1.4)*.9:Math.sqrt(1-q*q)*.8)*rr*cw)}}
+      ESKZ[i]=z}}
+  blur(EFX,EW,sh);blur(EFY,EW,sh);blur(EFX,EW,sh);blur(EFY,EW,sh);
+  for(let i=0;i<EG;i++){const l=Math.hypot(EFX[i],EFY[i])||1;EFX[i]/=l;EFY[i]/=l}
+  const EA=new Int16Array(EG);for(let i=0;i<EG;i++)EA[i]=Math.round(Math.atan2(EFY[i],EFX[i])/Math.PI*32767);
+  blur(EZ,EW,sh);blur(EZ,EW,sh);blur(ESKZ,EW,sh);
+  /* Dãy đồi thành khối khi bay (tranh giữ nguyên khi xem): mỗi cột ảnh rộng tìm sống đồi là chỗ trời sáng chuyển sang đồi tối rõ nhất.
+     Sườn đồi nhô ra phía trước: sống đồi nằm sát vách, càng xuống chân càng gần, giữa sườn phồng tròn (đồi càng cao phồng càng nhiều).
+     Tô khối theo ánh trăng: viền tối mảnh ở sống đồi, ngay dưới là dải sáng, xuống chân đồi tối dần. */
+  const RID=new Float32Array(EW),RWt=new Float32Array(EW),hy0=(sh*.5)|0,hy1=(sh*.74)|0,hyF=sh*.79,HK=Math.max(3,Math.round(sh*.012));
+  for(let x=0;x<EW;x++){let best=0,by=hy0;for(let y=hy0;y<=hy1;y++){let a=0,b=0;for(let k=1;k<=HK;k++)for(let dx=-2;dx<=2;dx++){const xx=(x+dx+EW)%EW;a+=EL[(y-k)*EW+xx];b+=EL[(y+k-1)*EW+xx]}
+    const d=(a-b)/(HK*5);if(d>best){best=d;by=y}}RID[x]=by;RWt[x]=Math.min(1,Math.max(0,(best-.03)/.06))}
+  {const m=RID.slice(),w=8;for(let x=0;x<EW;x++){const a=[];for(let k=-w;k<=w;k++)a.push(m[(x+k+EW)%EW]);a.sort((p,q)=>p-q);RID[x]=a[w]}
+   for(let p=0;p<3;p++){const r=RID.slice(),q=RWt.slice();for(let x=0;x<EW;x++){let a=0,b=0;for(let k=-5;k<=5;k++){a+=r[(x+k+EW)%EW];b+=q[(x+k+EW)%EW]}RID[x]=a/11;RWt[x]=b/11}}}
+  const EZF=new Float32Array(EG),EHS=new Float32Array(EG).fill(1);
+  for(let x=0;x<EW;x++){const r=RID[x],wt=RWt[x],H=Math.max(4,hyF-r),hf=Math.min(1.3,Math.max(.4,H/sh/.2)),zF=EZ[Math.min(sh-1,Math.round(hyF))*EW+x]*3;
+    for(let y=0;y<sh;y++){const i=y*EW+x,z3=EZ[i]*3;let dz=z3,sv=0;
+      if(y>=hy0-HK&&y<r)dz=z3*(1-wt);
+      else if(y>=r&&y<hyF){const t=(y-r)/H;dz=z3+(zF*(1-(1-t)*(1-t))+200*Math.sin(Math.PI*t)*hf-z3)*wt;
+        sv=wt*Math.min(1,t/.04,(1-t)/.12)}
+      EZF[i]=dz;EHS[i]=sv}}
+  blur(EZF,EW,sh);
+  /* tô khối theo ánh trăng (trên, bên phải, hơi chếch về phía người xem): mặt dốc quay về trăng sáng lên, chân đồi úp xuống và sườn trái tối đi; viền tối mảnh ở sống đồi */
+  {const lx=.45,ly=.75,lz=.48,M=EHS.slice();for(let y=1;y<sh-1;y++)for(let x=0;x<EW;x++){const i=y*EW+x,m=M[i];if(m<=0){EHS[i]=1;continue}
+    const gx=(EZF[y*EW+(x+1)%EW]-EZF[y*EW+(x-1+EW)%EW])/(2*cw),gy=(EZF[i+EW]-EZF[i-EW])/(2*cw),nl=Math.hypot(gx,gy,1),d=(-gx*lx+gy*ly+lz)/nl;
+    let sv=.42+1.05*Math.max(0,d);const t=(y-RID[x])/Math.max(4,hyF-RID[x]);if(t<.03)sv*=.72;EHS[i]=1+(sv-1)*m}
+   EHS[0]=1;for(let x=0;x<EW;x++){EHS[x]=1;EHS[(sh-1)*EW+x]=1}}
+  const ZF=new Float32Array(G),HS=new Float32Array(G).fill(1);
+  for(let y=0;y<sh;y++)for(let x=0;x<sw;x++){const i=y*sw+x,e=y*EW+sw+x;if(CY[i]){ZF[i]=Z[i]*3;continue}ZF[i]=EZF[e];HS[i]=EHS[e]}
+  /* Hạt tràn viền: NE hạt đầu tiên vẽ hai dải mở rộng hai bên tranh (màn hình ngang) */
+  /* Làng khi bay vào tranh, vẽ theo đúng phong cách bức tranh: màu lấy từ chính ngôi làng và cây bách trong tranh, mỗi nhà phủ nét cọ cùng cỡ, cùng kiểu với bầu trời,
+     nét trùm cả ra mép nên viền nhà nhòe như nét vẽ tay. Bên dưới là khối nhà tô màu nét cọ chỉ để lấp khe và che nhà phía sau. Phố chính chạy thẳng tới nhà thờ đúng hướng tháp trong tranh. */
+  let vsd=11;const vr=()=>((vsd=(vsd*1664525+1013904223)>>>0)/4294967296),pick=a=>a[(vr()*a.length)|0];
+  const flY=r=>(.5-vb)*Hw-Math.pow(Math.max(0,(1-r/Rw)/.96),.8)*55;
+  const VPX={wl:[],wm:[],wr:[],dk:[],ye:[],gr:[]};
+  for(let y=(sh*.74)|0;y<sh*.97;y++)for(let x=(sw*.4)|0;x<sw*.98;x++){const i=(y*sw+x)*4,r=D[i],g=D[i+1],b=D[i+2],l=(r*.299+g*.587+b*.114)/255,c=[r,g,b];
+    if(r>165&&g>125&&b<130)VPX.ye.push(c);else if(r>b+22&&l>.2)VPX.wr.push(c);else if(l<.15)VPX.dk.push(c);else if(b>=r&&l>.4)VPX.wl.push(c);else if(b>=r&&l>.2)VPX.wm.push(c)}
+  for(let i=0;i<G;i++)if(CY[i]){const r=D[i*4],g=D[i*4+1],b=D[i*4+2];if(g>=r*.8)VPX.gr.push([r,g,b])}
+  const FB={wl:[[120,160,190],[150,180,190]],wm:[[50,90,140],[60,110,130]],wr:[[150,90,50],[170,110,60]],dk:[[20,30,60]],ye:[[242,214,75],[250,200,80]],gr:[[30,80,55],[45,100,60]]};
+  for(const k in VPX)if(VPX[k].length<20)VPX[k]=VPX[k].concat(FB[k]);
+  const mix=(a,b,t)=>[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t,a[2]+(b[2]-a[2])*t];
+  /* bảng màu tường (sáng xanh lam, xanh ngọc đậm) và mái (nâu cam ấm, xanh đêm), mỗi bảng 6 màu lấy từ tranh */
+  /* tăng tương phản với nền tranh: cửa sổ vàng sáng hơn, nét tối sẫm hơn; tường sáng ngả kem, tường xanh ngọc đậm tươi; mái cam rực, mái xanh đêm sẫm */
+  const sat=(c,k)=>{const m=(c[0]+c[1]+c[2])/3;return c.map(v=>Math.max(0,Math.min(255,m+(v-m)*k)))};
+  VPX.ye=VPX.ye.map(c=>mix(c,[255,228,100],.5));VPX.dk=VPX.dk.map(c=>c.map(v=>v*.65));
+  const WPAL=[],RPAL=[];for(let k=0;k<7;k++){const L=k<4;WPAL.push(Array.from({length:6},(_,j)=>L?mix(pick(j<4?VPX.wl:VPX.wm),[238,226,190],.42):sat(pick(j<2?VPX.wl:VPX.wm),1.35).map(v=>v*1.08)))}
+  for(let k=0;k<6;k++)RPAL.push(Array.from({length:6},(_,j)=>k<3?(j<5?sat(pick(VPX.wr),1.45).map(v=>Math.min(255,v*1.15)):pick(VPX.dk)):(j<4?sat(pick(VPX.wm),1.2).map(v=>v*.55):pick(VPX.dk))));
+  const TPAL=Array.from({length:6},()=>mix(pick(VPX.wl),[240,232,205],.55)),SPAL=Array.from({length:6},()=>mix(pick(VPX.wl),[232,238,245],.62));
+  /* vị trí cửa sổ/cửa ra vào trên mặt tường (tỉ lệ 0..1), dùng chung cho nét cọ và lớp nền */
+  /* mặt trước: cửa sổ sát hai mép, khung tranh (KTZ) treo giữa cửa sổ và cửa ra vào */
+  const KTU=[[.195,.405],[.595,.805]],KTT=.58,ktz=(w,h)=>{const hh=(KTU[0][1]-KTU[0][0])*w*9/16/h/2;return KTU.map(u=>[u[0],KTT-hh,u[1],KTT+hh])};
+  const WIN={0:[[.06,.44,.17,.72],[.83,.44,.94,.72]],1:[[.4,.42,.6,.72]],2:[[.15,.45,.3,.72],[.7,.45,.85,.72]]},DOORZ=[.42,0,.58,.52];
+  const inZ=(u,t,z)=>u>z[0]&&u<z[2]&&t>z[1]&&t<z[3];
+  const vL=PW/C*2.2*2.25,vDen=1.45/(.785*vL*vL*.42);
+  const VP=[],VT=[],VC=[],VG=[],VN=[],VIL=[];
+  const add=(a,b,k=1)=>[a[0]+b[0]*k,a[1]+b[1]*k,a[2]+b[2]*k],vlen=a=>Math.hypot(a[0],a[1],a[2]),nrm=a=>{const l=vlen(a)||1;return[a[0]/l,a[1]/l,a[2]/l]},crs=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+  function emit(o,a,b,nn,cf,tri,g,tang,jx){const ar=vlen(crs(a,b))*(tri?.5:1),cnt=Math.round(ar*vDen),ta=tang||nrm(a),tb=jx||nrm(b);
+    for(let k=0;k<cnt;k++){let u=vr(),t=vr();if(tri&&u+t>1){u=1-u;t=1-t}const p=add(add(add(o,a,u),b,t),nn,3),c=cf(u,t);if(!c)continue;
+      const tt=nrm(add(ta,tb,(vr()-.5)*.45));VP.push(p[0],p[1],p[2]);VN.push(nn[0],nn[1],nn[2]);VT.push(tt[0],tt[1],tt[2]);VC.push(c[0]/255,c[1]/255,c[2]/255);VG.push(g)}}
+  const jc=(c,a)=>{const k=1+(vr()-.5)*a;return[c[0]*k,c[1]*k,c[2]*k]};
+  /* nhà: tâm đáy (x,z), fr hướng mặt trước; khung tọa độ: ex ngang, lên, fr trước */
+  function house(x,z,fr,w,d,h,rh,o){o=o||{};const g=flY(Math.hypot(x,z))-2,A=Math.atan2(fr[0],fr[2]),ex=[Math.cos(A),0,-Math.sin(A)],B=[x,g,z],
+      P=p=>[B[0]+ex[0]*p[0]+fr[0]*p[2],B[1]+p[1],B[2]+ex[2]*p[0]+fr[2]*p[2]],V=v=>[ex[0]*v[0]+fr[0]*v[2],v[1],ex[2]*v[0]+fr[2]*v[2]];
+    const wp=o.wp!=null?o.wp:(vr()*WPAL.length)|0,rp=o.rp!=null?o.rp:(vr()*RPAL.length)|0,lit=o.lit!=null?o.lit:vr()<.8,door=o.door!==false,wpal=WPAL[wp],rpal=RPAL[rp];
+    const KZ=ktz(w,h),wf=kind=>(u,t)=>{if(kind===0&&door&&KZ.some(z=>inZ(u,t,z)))return null;if(lit&&WIN[kind].some(z=>inZ(u,t,z)))return jc(pick(VPX.ye),.12);if(!lit&&WIN[kind].some(z=>inZ(u,t,z)))return jc(pick(VPX.dk),.2);
+      if(kind===0&&door&&inZ(u,t,DOORZ))return jc(pick(VPX.dk),.25);if((u<.06||u>.94||t>.93)&&vr()<.8)return jc(pick(VPX.dk),.2);return jc(pick(wpal),.12)};
+    emit(P([-w/2,0,d/2]),V([w,0,0]),[0,h,0],fr,wf(0),0,g);
+    emit(P([w/2,0,-d/2]),V([-w,0,0]),[0,h,0],V([0,0,-1]),wf(2),0,g);
+    emit(P([-w/2,0,-d/2]),V([0,0,d]),[0,h,0],V([-1,0,0]),wf(1),0,g);
+    emit(P([w/2,0,d/2]),V([0,0,-d]),[0,h,0],ex,wf(1),0,g);
+    const ov=10,dr=ov*rh/(d/2),X=w/2+ov,Z=d/2+ov,yl=h-dr,yt=h+rh,rf=(u,t)=>t<.07&&vr()<.6?jc(pick(VPX.dk),.2):jc(pick(rpal),.15);
+    emit(P([-X,yl,Z]),V([2*X,0,0]),V([0,yt-yl,-Z]),nrm(V([0,Z,yt-yl])),rf,0,g,nrm(V([0,yt-yl,-Z])));
+    emit(P([X,yl,-Z]),V([-2*X,0,0]),V([0,yt-yl,Z]),nrm(V([0,Z,-(yt-yl)])),rf,0,g,nrm(V([0,yt-yl,Z])));
+    const gf=()=>jc(pick(wpal),.12);emit(P([-w/2,h,-d/2]),V([0,0,d]),V([0,rh,d/2]),V([-1,0,0]),gf,1,g);emit(P([w/2,h,-d/2]),V([0,0,d]),V([0,rh,d/2]),ex,gf,1,g);
+    VIL.push({t:'house',x,z,g,A,w,d,h,rh,wp,rp,lit,door,ktz:KZ})}
+  function cone(x,z,g,y0,Rr,H,cf,t){const cnt=Math.round(Math.PI*Rr*Math.hypot(Rr,H)*vDen);
+    for(let k=0;k<cnt;k++){const q=1-Math.sqrt(vr()),ph=vr()*6.2832,r=Rr*(1-q)+3,cp=Math.cos(ph),sp=Math.sin(ph),c=cf(q),tt=nrm([-cp*Rr+(vr()-.5)*.35*H,H,-sp*Rr]);
+      VP.push(x+cp*r,y0+q*H,z+sp*r);{const nn=nrm([cp*H,Rr,sp*H]);VN.push(nn[0],nn[1],nn[2])}VT.push(tt[0],tt[1],tt[2]);VC.push(c[0]/255,c[1]/255,c[2]/255);VG.push(g)}
+    VIL.push({t,x,z,g,y0,Rr,H})}
+  function blob(x,z,g,Rr,cf){const cnt=Math.max(10,Math.round(Math.PI*2*Rr*Rr*vDen*1.4));
+    for(let k=0;k<cnt;k++){const ph=vr()*6.2832,y=vr()*1.3-.3,q=Math.sqrt(Math.max(0,1-y*y)),c=cf();VP.push(x+Math.cos(ph)*q*(Rr+3),g+Rr*.7+y*(Rr+3),z+Math.sin(ph)*q*(Rr+3));
+      VT.push(-Math.sin(ph),.3,Math.cos(ph));VN.push(Math.cos(ph)*q,y,Math.sin(ph)*q);VC.push(c[0]/255,c[1]/255,c[2]/255);VG.push(g)}VIL.push({t:'bush',x,z,g,Rr})}
+  const ths=(.57-.5)*ANG,SD=[Math.sin(ths),0,-Math.cos(ths)],SPp=[Math.cos(ths),0,Math.sin(ths)],at=(r,l)=>[SD[0]*r+SPp[0]*l,SD[2]*r+SPp[2]*l],ng=a=>[-a[0],-a[1],-a[2]];
+  const placed=[];
+  for(const side of[-1,1]){let r=190+side*20;while(r<860){const w=130+vr()*55,d=95+vr()*35,h=72+vr()*34,rh=46+vr()*30,lat=side*(95+d/2+vr()*16),[x,z]=at(r+w/2,lat);
+    house(x,z,side<0?SPp:ng(SPp),w,d,h,rh);placed.push([x,z,Math.max(w,d)*.62]);r+=w+18+vr()*36}}
+  /* nhà thờ: thân mái dốc chạy dọc phố, tháp vuông phía trước, trên cùng là chóp nhọn (màu xanh đêm như tháp trong tranh); nét cọ trên thân tháp xếp dọc, hơi nghiêng lệch như vẽ tay */
+  {const[x,z]=at(1185,0);house(x,z,SPp,240,140,135,85,{wp:0,rp:4,door:false,lit:true});placed.push([x,z,150]);
+   const[tx,tz]=at(1020,0),g=flY(1020)-2,TW=72,TH=330,A=Math.atan2(SPp[0],SPp[2]),ex=[Math.cos(A),0,-Math.sin(A)],fr=SPp,wpal=TPAL;
+   const tf=(u,t)=>t>.78&&t<.92&&u>.38&&u<.62?jc(pick(VPX.dk),.2):t>.42&&t<.5&&u>.42&&u<.58?jc(pick(VPX.ye),.1):(u<.07||u>.93||t>.96)&&vr()<.8?jc(pick(VPX.dk),.2):jc(pick(wpal),.12);
+   const B=[tx,g,tz],Pp=p=>[B[0]+ex[0]*p[0]+fr[0]*p[2],B[1]+p[1],B[2]+ex[2]*p[0]+fr[2]*p[2]],Vv=v=>[ex[0]*v[0]+fr[0]*v[2],v[1],ex[2]*v[0]+fr[2]*v[2]];
+   const UP=[0,1,0];emit(Pp([-TW/2,0,TW/2]),Vv([TW,0,0]),[0,TH,0],fr,tf,0,g,UP,ex);emit(Pp([TW/2,0,-TW/2]),Vv([-TW,0,0]),[0,TH,0],ng(fr),tf,0,g,UP,ex);
+   emit(Pp([-TW/2,0,-TW/2]),Vv([0,0,TW]),[0,TH,0],ng(ex),tf,0,g,UP,fr);emit(Pp([TW/2,0,TW/2]),Vv([0,0,-TW]),[0,TH,0],ex,tf,0,g,UP,fr);
+   VIL.push({t:'tower',x:tx,z:tz,g,A,TW,TH});
+   cone(tx,tz,g,g+TH,46,360,q=>vr()<.3?jc(pick(VPX.dk),.2):jc(pick(SPAL),.1),'spire');placed.push([tx,tz,70])}
+  const free=(x,z,rr)=>Math.hypot(x-Cc.x,z-Cc.z)>rr+230&&placed.every(p=>Math.hypot(x-p[0],z-p[1])>rr+p[2]+12);
+  for(let k=0;k<2500&&placed.length<130;k++){const th=k<1700?vr()*1.08:-.95+vr()*.95,r=260+vr()*930,x=Math.sin(th)*r,z=-Math.cos(th)*r,l=x*SPp[0]+z*SPp[2],rr=x*SD[0]+z*SD[2];
+    const w=80+vr()*45,d=64+vr()*28;if(Math.abs(l)<112&&rr<1320&&rr>-50)continue;if(!free(x,z,Math.max(w,d)*.55))continue;
+    const a=vr()*6.2832;house(x,z,[Math.cos(a),0,Math.sin(a)],w,d,50+vr()*30,30+vr()*24);placed.push([x,z,Math.max(w,d)*.55])}
+  /* cây bách nhỏ và bụi cây tròn: màu lấy từ cây bách trong tranh */
+  for(let k=0,m=0;k<300&&m<20;k++){const th=-.15+vr()*1.05,r=380+vr()*900,x=Math.sin(th)*r,z=-Math.cos(th)*r,l=x*SPp[0]+z*SPp[2];if(Math.abs(l)<88||!free(x,z,28))continue;
+    const g=flY(r)-2;cone(x,z,g,g,20+vr()*10,110+vr()*80,()=>vr()<.15?jc(pick(VPX.dk),.2):jc(pick(VPX.gr),.15),'tree');placed.push([x,z,30]);m++}
+  for(let k=0,m=0;k<300&&m<18;k++){const th=-.05+vr()*.95,r=330+vr()*850,x=Math.sin(th)*r,z=-Math.cos(th)*r,l=x*SPp[0]+z*SPp[2];if(Math.abs(l)<85||!free(x,z,24))continue;
+    blob(x,z,flY(r)-2,18+vr()*12,()=>jc(pick(VPX.gr).map((v,i)=>i===2?v*1.2:v),.2));placed.push([x,z,24]);m++}
+  /* chỗ người xem đứng khi xem toàn cảnh: giữa phố chính, tháp nhà thờ ở phía trước */
+  const VC0=at(480,0);
+  const Nv=VG.length,VPa=new Float32Array(VP),VTa=new Float32Array(VT),VCa=new Float32Array(VC),VGa=new Float32Array(VG),VNa=new Float32Array(VN);
+  const Nm=C*R,NE=Math.round(Nm*1.6),Ncy=Math.round(Nm*cuN/G),Nbg=Ncy,N=Nm+NE+Nbg,pos=new Float32Array(N*3),vel=new Float32Array(N*3),col=new Uint8Array(N*3),tgt=new Float32Array(N*3);
+  const ang=new Int16Array(N),size=new Float32Array(N),alp=new Uint8Array(N),TH=new Uint8Array(N).map(()=>(Math.random()*4)|0),fu=new Float32Array(N),fv=new Float32Array(N),age=new Float32Array(N),life=new Float32Array(N);
+  const cell=PW/C;
+  /* grp: 0 tranh, 1 cây bách, 2 nền sau cây (chỉ hiện khi cây tách ra thành khối 3D, lấy màu ở phần đã vẽ lại của ảnh rộng) */
+  const grp=new Uint8Array(N),bk=new Uint8Array(N);
+  function spawn(n){const arr=grpIdx[grp[n]?1:0],p=arr[(Math.random()*arr.length)|0];fu[n]=p%sw+Math.random();fv[n]=(p/sw|0)+Math.random();age[n]=0;life[n]=110+Math.random()*230;bk[n]=0}
+  for(let n=0;n<N;n++){fu[n]=Math.random()*sw;fv[n]=Math.random()*sh;grp[n]=n>=N-Ncy?1:n>=NE&&n<NE+Nbg?2:0;spawn(n);age[n]=Math.random()*life[n];size[n]=cell;
+    const gi=(fv[n]|0)*sw+(fu[n]|0);col[n*3]=D[gi*4];col[n*3+1]=D[gi*4+1];col[n*3+2]=D[gi*4+2];
+    const th=Math.random()*6.283,ps=Math.acos(2*Math.random()-1),rr=900+Math.random()*700;
+    pos[n*3]=Math.sin(ps)*Math.cos(th)*rr;pos[n*3+1]=Math.sin(ps)*Math.sin(th)*rr*.6;pos[n*3+2]=Math.cos(ps)*rr*.5}
+  status.textContent=N.toLocaleString('vi-VN')+' hạt sáng đang chảy';
+  const et=new Float32Array(NE),ev=new Float32Array(NE),egi=new Int32Array(NE);let EXT=0,pD=1e4,pX=0;
+  /* Hạt hai bên: vị trí et (0 ở mép tranh, 1 ở mép màn hình hoặc hết vách 120° phía sau), lấy mẫu ở ảnh rộng */
+
+  let extK=0;const ARC=(Math.PI-ANG/2)*Rw;
+  function extSrc(n){const d=et[n]*extK,x=(n&1)?(2+d)*sw:(1-d)*sw;return Math.min(sh-1,(ev[n]*sh)|0)*EW+((x|0)%EW+EW)%EW}
+  /* hai đầu dải gặp nhau sau lưng: mỗi đầu vượt quá 1 một đoạn EOV rồi mờ dần, để chỗ giáp không thưa thành vạch */
+  const EOV=.04;
+  let emin=0,ext0=0;function spawnExt(n){ev[n]=Math.random();et[n]=emin+Math.random()*(1+EOV-emin);age[n]=0;life[n]=110+Math.random()*230}
+  for(let n=0;n<NE;n++){spawnExt(n);age[n]=Math.random()*life[n]}
+  const DPRL=[1.5,1.25,1,.85,.7],dprMax=Math.min(devicePixelRatio||1,1.5);let dprQ=DPRL.find(x=>x<=dprMax)||.7;
+  const renderer=new THREE.WebGLRenderer({canvas:cv,antialias:false,alpha:false,preserveDrawingBuffer:false});renderer.setClearColor(new THREE.Color(BGC[0]/255,BGC[1]/255,BGC[2]/255),1);renderer.autoClear=false;
+  const fadeMat=new THREE.MeshBasicMaterial({color:new THREE.Color(BGC[0]/255,BGC[1]/255,BGC[2]/255),transparent:true,opacity:.24,depthTest:false,depthWrite:false}),fadeScene=new THREE.Scene(),fadeCam=new THREE.OrthographicCamera(-1,1,1,-1,0,1);
+  fadeScene.add(new THREE.Mesh(new THREE.PlaneGeometry(2,2),fadeMat));
+  const scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(FOV,1,10,8000),group=new THREE.Group();scene.add(group);
+  const geo=new THREE.BufferGeometry(),dyn=a=>a.setUsage(THREE.DynamicDrawUsage);
+  geo.setAttribute('position',dyn(new THREE.BufferAttribute(pos,3)));geo.setAttribute('aColor',dyn(new THREE.BufferAttribute(col,3,true)));
+  geo.setAttribute('aAngle',dyn(new THREE.BufferAttribute(ang,1,true)));geo.setAttribute('aAlpha',dyn(new THREE.BufferAttribute(alp,1,true)));
+  geo.setAttribute('aSize',new THREE.BufferAttribute(size,1));geo.setAttribute('aGrp',new THREE.BufferAttribute(grp,1));
+  const mat=new THREE.ShaderMaterial({transparent:true,depthWrite:false,blending:THREE.NormalBlending,uniforms:{uScale:{value:1},uTime:{value:0},uDot:{value:0},uSize:{value:1},uThin:{value:1},uDome:{value:0},uAsp:{value:1}},
+    vertexShader:'attribute vec3 aColor;attribute float aAngle;attribute float aSize;attribute float aAlpha;attribute float aGrp;uniform float uScale;uniform float uTime;uniform float uDot;uniform float uSize;uniform float uThin;uniform float uDome;uniform float uAsp;varying vec3 vC;varying vec2 vR;varying float vAl;'+
+      'void main(){if(aAlpha<.004){gl_Position=vec4(2.,2.,2.,1.);gl_PointSize=0.;return;}vec4 mv=modelViewMatrix*vec4(position,1.);gl_Position=projectionMatrix*mv;float lu=dot(aColor,vec3(.299,.587,.114));float gl=step(.72,lu);float w=sin(uTime*2.2+position.x*.013+position.y*.011);'+
+      'gl_PointSize=clamp(aSize*uSize*uThin*2.25*(1.+gl*(.25+.3*w))*uScale/-mv.z,1.2,64.);vC=aColor;vR=vec2(cos(aAngle*3.14159265),sin(aAngle*3.14159265));'+
+      /* mái vòm: hướng nét trong ảnh đổi thành hướng trên mặt cong (ngang = vòng quanh, dọc = xuống chân trời, có thêm phần xoắn), rồi chiếu lên màn hình */
+      'if(uDome>.001&&aGrp!=1.){vec3 p=position;float h=max(length(p.xz),1.);vec3 Tx=vec3(-p.z,0.,p.x)/h,Dy;'+
+      'if(p.y>'+(HH-2)+'.){vec3 q=p-vec3(0.,'+HH+'.,0.);float r=length(q),sE=atan(q.y,h)/1.5708;Dy=cross(q/r,Tx)*r*'+(1.5708/(VH*sh)).toFixed(6)+'-Tx*h*'+(2*TWK/(VH*sh)).toFixed(6)+'*sE;}'+
+      'else if(p.y>'+(GD+2)+'.)Dy=vec3(0.,-'+((HH-GD)/(.35*(1-VH)*sh)).toFixed(6)+',0.);else Dy=-vec3(p.x,0.,p.z)/h*'+(Rw*.97/(.65*(1-VH)*sh)).toFixed(6)+';'+
+      'vec3 T=normalize(vR.x*Tx*h*'+(ANG/sw).toFixed(6)+'+vR.y*Dy);vec4 c2=projectionMatrix*(modelViewMatrix*vec4(p+T*6.,1.));vec2 dd=c2.xy/c2.w-gl_Position.xy/gl_Position.w;dd.x*=uAsp;'+
+      'float a=atan(-dd.y,dd.x+1e-6);vec2 m=mix(vR,vec2(cos(a),sin(a)),uDome);float ml=length(m);vR=ml>.01?m/ml:vec2(cos(a),sin(a));}'+
+      'vAl=aAlpha;}',
+    fragmentShader:'varying vec3 vC;varying vec2 vR;varying float vAl;void main(){vec2 p=gl_PointCoord-.5;'+
+      'vec2 q=vec2(vR.x*p.x+vR.y*p.y,-vR.y*p.x+vR.x*p.y);q.y/=.42;float d=length(q);if(d>.5)discard;gl_FragColor=vec4(vC,smoothstep(.5,.28,d)*vAl);}'});
+  const ptsObj=new THREE.Points(geo,mat);ptsObj.frustumCulled=false;group.add(ptsObj);
+  /* Khối nền của làng: tô màu nét cọ cùng bảng màu để lấp khe giữa các nét và che hạt phía sau.
+     Mọi khối gộp thành một lưới, mọi mặt tô lấy từ một ảnh chung (atlas), nên cả làng chỉ tốn một lần vẽ; nhà mọc lên từ mặt đất tính ngay trên card đồ họa. */
+  const css=c=>'rgb('+(c[0]|0)+','+(c[1]|0)+','+(c[2]|0)+')';
+  function brush(x,W,H,dir,pal,dens,lw0,lw1,l0,l1){x.lineCap='round';const n=W*H*dens|0;for(let k=0;k<n;k++){const px=vr()*W,py=vr()*H,a=dir+(vr()-.5)*.5,l=l0+vr()*(l1-l0);
+    x.strokeStyle=css(pick(pal));x.lineWidth=lw0+vr()*(lw1-lw0);x.beginPath();x.moveTo(px-Math.cos(a)*l/2,py-Math.sin(a)*l/2);x.lineTo(px+Math.cos(a)*l/2,py+Math.sin(a)*l/2);x.stroke()}}
+  const avg=p=>p.reduce((a,c)=>[a[0]+c[0]/p.length,a[1]+c[1]/p.length,a[2]+c[2]/p.length],[0,0,0]);
+  function zones(x,W,H,zs,pal){for(const z of zs){const X=z[0]*W,Y=(1-z[3])*H,w=(z[2]-z[0])*W,h=(z[3]-z[1])*H;x.save();x.beginPath();x.rect(X,Y,w,h);x.clip();x.fillStyle=css(avg(pal));x.fillRect(X,Y,w,h);brush(x,W,H,1.57,pal,.02,8,12,14,26);x.restore()}}
+  const AT=1024,SW=128,SH=85,acv=document.createElement('canvas');acv.width=acv.height=AT;const actx=acv.getContext('2d'),slots={};let nslot=0;
+  function slot(key,LW,LH,fn){if(slots[key])return slots[key];const k=Math.min(nslot++,(AT/SW|0)*(AT/SH|0)-1),sx=(k%(AT/SW|0))*SW,sy=((k/(AT/SW|0))|0)*SH;
+    actx.save();actx.beginPath();actx.rect(sx,sy,SW,SH);actx.clip();actx.translate(sx,sy);actx.scale(SW/LW,SH/LH);fn(actx,LW,LH);actx.restore();
+    return slots[key]=[(sx+1)/AT,1-(sy+SH-1)/AT,(SW-2)/AT,(SH-2)/AT]}
+  const wallS=(wp,kind,lit,door)=>slot('w'+wp+kind+lit+door,256,170,(x,W,H)=>{const pal=WPAL[wp];x.fillStyle=css(avg(pal));x.fillRect(0,0,W,H);brush(x,W,H,0,pal,.012,10,16,28,50);
+    zones(x,W,H,WIN[kind],lit?VPX.ye.slice(0,40):VPX.dk.slice(0,40));if(kind===0&&door)zones(x,W,H,[DOORZ],VPX.dk.slice(0,40))});
+  const palS=(key,pal,dir)=>slot(key,256,128,(x,W,H)=>{x.fillStyle=css(avg(pal));x.fillRect(0,0,W,H);brush(x,W,H,dir,pal,.014,10,16,28,50)});
+  const MP=[],MU=[],MS=[],MG=[];
+  function tri(a,b,c,ua,ub,uc,rc,sh,g,nn){const e1=[b[0]-a[0],b[1]-a[1],b[2]-a[2]],e2=[c[0]-a[0],c[1]-a[1],c[2]-a[2]],cr=crs(e1,e2);
+    if(nn&&cr[0]*nn[0]+cr[1]*nn[1]+cr[2]*nn[2]<0){const t=b;b=c;c=t;const tu=ub;ub=uc;uc=tu}
+    for(const[p,u]of[[a,ua],[b,ub],[c,uc]]){MP.push(p[0],p[1],p[2]);MU.push(rc[0]+u[0]*rc[2],rc[1]+u[1]*rc[3]);MS.push(sh);MG.push(g)}}
+  const quad=(p0,p1,p2,p3,rc,sh,g,nn)=>{tri(p0,p1,p2,[0,0],[1,0],[1,1],rc,sh,g,nn);tri(p0,p2,p3,[0,0],[1,1],[0,1],rc,sh,g,nn)};
+  function coneM(x,z,g,y0,Rr,H,rc,sh){const n=10;for(let i=0;i<n;i++){const a0=i/n*6.2832,a1=(i+1)/n*6.2832,b0=[x+Math.cos(a0)*Rr,y0,z+Math.sin(a0)*Rr],b1=[x+Math.cos(a1)*Rr,y0,z+Math.sin(a1)*Rr],am=(a0+a1)/2;
+    tri(b0,b1,[x,y0+H,z],[i/n,0],[(i+1)/n,0],[(i+.5)/n,1],rc,sh,g,[Math.cos(am)*H,Rr,Math.sin(am)*H])}}
+  /* Khung tranh hợp với nhà: viền khung tô nét cọ bằng bảng màu mái (mỗi bảng mái một kiểu viền, nhà nào dùng viền theo mái nhà đó), trong khung là một đoạn của bức tranh
+     vẽ lại bằng nét cọ cùng màu và cùng hướng chảy như hạt tranh, nên khung trông như được vẽ chung một nét với tường nhà. Mọi khung dùng chung một ảnh, gộp thành một lưới */
+  const KTC=[[.9,.17],[.5,.33],[.665,.47],[.24,.22],[.27,.62],[.6,.82],[.42,.86],[.355,.53],[.13,.48],[.235,.17],[.705,.23],[.82,.6],[.4,.1],[.82,.86],[.76,.36]],KTN=5;
+  const ktCv=document.createElement('canvas');ktCv.width=1024;ktCv.height=1024;const kx=ktCv.getContext('2d'),KSW=204,KSH=115,ktRc=[],KDK=css(avg(VPX.dk));kx.lineCap='round';
+  /* vẽ một khung tranh vào ô (sx,sy,SW,SH): viền nét cọ theo bảng màu mái, trong là đoạn tranh c vẽ lại bằng nét cọ; k là hệ số phóng nét khi vẽ ảnh lớn */
+  function ktPaint(kx,sx,sy,SW,SH,b,c,pal,k){kx.save();kx.lineCap='round';kx.beginPath();kx.rect(sx,sy,SW,SH);kx.clip();
+    kx.fillStyle=css(avg(pal));kx.fillRect(sx,sy,SW,SH);
+    for(let q=0;q<70*k;q++){const side=q&3,t=vr(),hz=side<2,l=(14+vr()*22)*k;kx.strokeStyle=css(jc(pick(pal),.18));kx.lineWidth=(4+vr()*4)*k;kx.beginPath();
+      const px=hz?sx+t*SW:(side===2?sx+3*k+vr()*(b-6*k):sx+SW-3*k-vr()*(b-6*k)),py=hz?(side===0?sy+3*k+vr()*(b-6*k):sy+SH-3*k-vr()*(b-6*k)):sy+t*SH;
+      kx.moveTo(px-(hz?l/2:0),py-(hz?0:l/2));kx.lineTo(px+(hz?l/2:0),py+(hz?0:l/2));kx.stroke()}
+    kx.strokeStyle=KDK;kx.lineWidth=3*k;kx.strokeRect(sx+1.5*k,sy+1.5*k,SW-3*k,SH-3*k);kx.lineWidth=4*k;kx.strokeRect(sx+b-2*k,sy+b-2*k,SW-2*b+4*k,SH-2*b+4*k);
+    const W=SW-2*b,H=SH-2*b,vh=.34,uw=vh*sh/sw*W/H,u0=Math.max(0,Math.min(1-uw,c[0]-uw/2)),v0=Math.max(0,Math.min(1-vh,c[1]-vh/2)),X=sx+b,Y=sy+b;
+    kx.beginPath();kx.rect(X,Y,W,H);kx.clip();kx.drawImage(img,u0*img.naturalWidth,v0*img.naturalHeight,uw*img.naturalWidth,vh*img.naturalHeight,X,Y,W,H);
+    const n=(W*H*.05/(k*k))|0;for(let q=0;q<n;q++){const px=vr()*W,py=vr()*H,gx=Math.min(sw-1,((u0+px/W*uw)*sw)|0),gy=Math.min(sh-1,((v0+py/H*vh)*sh)|0),gi=gy*sw+gx,an=FA[gi]/32767*Math.PI,l=(7+vr()*6)*k;
+      kx.strokeStyle='rgb('+D[gi*4]+','+D[gi*4+1]+','+D[gi*4+2]+')';kx.lineWidth=(3+vr()*1.6)*k;kx.beginPath();kx.moveTo(X+px-Math.cos(an)*l/2,Y+py-Math.sin(an)*l/2);kx.lineTo(X+px+Math.cos(an)*l/2,Y+py+Math.sin(an)*l/2);kx.stroke()}
+    kx.restore()}
+  /* mỗi ô khung mang một đoạn tranh; mỗi đoạn tranh gắn với một dự án (window.PF), nên bấm khung nào mở dự án đó */
+  const ktCrop=[],FR=[];
+  for(let rp=0;rp<RPAL.length;rp++)for(let j=0;j<KTN;j++){const i=rp*KTN+j,ci=(rp*3+j*4)%KTC.length,sx=(i%5)*KSW,sy=((i/5)|0)*KSH;ktCrop[i]=ci;
+    ktPaint(kx,sx,sy,KSW,KSH,13,KTC[ci],RPAL[rp],1);
+    ktRc.push([(sx+1)/1024,1-(sy+KSH-1)/1024,(KSW-2)/1024,(KSH-2)/1024])}
+  const KP=[],KU=[],KS=[],KG=[];
+  function ktTri(a,b,c,ua,ub,uc,rc,g,nn){const e1=[b[0]-a[0],b[1]-a[1],b[2]-a[2]],e2=[c[0]-a[0],c[1]-a[1],c[2]-a[2]],cr=crs(e1,e2);
+    if(cr[0]*nn[0]+cr[1]*nn[1]+cr[2]*nn[2]<0){const t=b;b=c;c=t;const tu=ub;ub=uc;uc=tu}
+    for(const[p,u]of[[a,ua],[b,ub],[c,uc]]){KP.push(p[0],p[1],p[2]);KU.push(rc[0]+u[0]*rc[2],rc[1]+u[1]*rc[3]);KS.push(1);KG.push(g)}}
+  const ktQuad=(p0,p1,p2,p3,rc,g,nn)=>{ktTri(p0,p1,p2,[0,0],[1,0],[1,1],rc,g,nn);ktTri(p0,p2,p3,[0,0],[1,1],[0,1],rc,g,nn)};
+  for(const it of VIL){const{x,z,g}=it,cA=Math.cos(it.A||0),sA=Math.sin(it.A||0),L=(lx,ly,lz)=>[x+cA*lx+sA*lz,g+ly,z-sA*lx+cA*lz],Nv3=(lx,ly,lz)=>[cA*lx+sA*lz,ly,-sA*lx+cA*lz];
+    if(it.t==='house'){const{w,d,h,rh,wp,rp,lit,door}=it,k0=door?0:2,w2=w/2,d2=d/2;
+      if(door){const k1=(vr()*KTN)|0,k2=(k1+1+((vr()*(KTN-1))|0))%KTN;[k1,k2].forEach((k,j)=>{const z=it.ktz[j],x0=-w2+z[0]*w,x1=-w2+z[2]*w,y0=z[1]*h,y1=z[3]*h,zz=d2+5;
+        ktQuad(L(x0,y0,zz),L(x1,y0,zz),L(x1,y1,zz),L(x0,y1,zz),ktRc[it.rp*KTN+k],g,Nv3(0,0,1));
+        {const c0=L((x0+x1)/2,0,zz),ci=ktCrop[it.rp*KTN+k];FR.push({x:c0[0],z:c0[2],g,ly:(y0+y1)/2,hw:(x1-x0)/2,hh:(y1-y0)/2,n:Nv3(0,0,1),hs:it,pid:window.PF?PF.cropPid(ci):null})}})}
+      quad(L(-w2,0,d2),L(w2,0,d2),L(w2,h,d2),L(-w2,h,d2),wallS(wp,k0,lit,door),1,g,Nv3(0,0,1));
+      quad(L(w2,0,-d2),L(-w2,0,-d2),L(-w2,h,-d2),L(w2,h,-d2),wallS(wp,2,lit,door),.84,g,Nv3(0,0,-1));
+      quad(L(w2,0,d2),L(w2,0,-d2),L(w2,h,-d2),L(w2,h,d2),wallS(wp,1,lit,door),.9,g,Nv3(1,0,0));
+      quad(L(-w2,0,-d2),L(-w2,0,d2),L(-w2,h,d2),L(-w2,h,-d2),wallS(wp,1,lit,door),.86,g,Nv3(-1,0,0));
+      const ov=10,dr=ov*rh/d2,X=w2+ov,Z=d2+ov,yl=h-dr,yt=h+rh,rs=palS('r'+rp,RPAL[rp],1.57);
+      quad(L(-X,yl,Z),L(X,yl,Z),L(X,yt,0),L(-X,yt,0),rs,1,g,Nv3(0,Z,yt-yl));quad(L(-X,yl,Z),L(X,yl,Z),L(X,yt,0),L(-X,yt,0),rs,.5,g,Nv3(0,-Z,-(yt-yl)));
+      quad(L(X,yl,-Z),L(-X,yl,-Z),L(-X,yt,0),L(X,yt,0),rs,.88,g,Nv3(0,Z,-(yt-yl)));quad(L(X,yl,-Z),L(-X,yl,-Z),L(-X,yt,0),L(X,yt,0),rs,.5,g,Nv3(0,-Z,yt-yl));
+      const gs=wallS(wp,2,lit,door);tri(L(-w2+.5,h,d2),L(-w2+.5,h,-d2),L(-w2+.5,yt,0),[0,0],[1,0],[.5,.6],gs,.86,g,Nv3(-1,0,0));tri(L(w2-.5,h,-d2),L(w2-.5,h,d2),L(w2-.5,yt,0),[0,0],[1,0],[.5,.6],gs,.86,g,Nv3(1,0,0))}
+    else if(it.t==='tower'){const T=it.TW/2,H=it.TH,ts=palS('tw',TPAL,1.57);
+      quad(L(-T,0,T),L(T,0,T),L(T,H,T),L(-T,H,T),ts,1,g,Nv3(0,0,1));quad(L(T,0,-T),L(-T,0,-T),L(-T,H,-T),L(T,H,-T),ts,.84,g,Nv3(0,0,-1));
+      quad(L(T,0,T),L(T,0,-T),L(T,H,-T),L(T,H,T),ts,.9,g,Nv3(1,0,0));quad(L(-T,0,-T),L(-T,0,T),L(-T,H,T),L(-T,H,-T),ts,.86,g,Nv3(-1,0,0))}
+    else if(it.t==='spire')coneM(x,z,g,it.y0,it.Rr,it.H,palS('spire',SPAL,1.57),.95);
+    else if(it.t==='tree')coneM(x,z,g,it.y0,it.Rr,it.H,palS('tree',VPX.gr.slice(0,80),1.57),.9);
+    else if(it.t==='bush'){const sg=new THREE.SphereGeometry(it.Rr,10,8).toNonIndexed(),pp=sg.attributes.position.array,uu=sg.attributes.uv.array,rc=palS('bu',VPX.gr.slice(0,80),0);
+      for(let i=0;i<pp.length/3;i++){MP.push(x+pp[i*3],g+it.Rr*.7+pp[i*3+1],z+pp[i*3+2]);MU.push(rc[0]+uu[i*2]*rc[2],rc[1]+uu[i*2+1]*rc[3]);MS.push(.9);MG.push(g)}sg.dispose()}}
+  const atex=new THREE.CanvasTexture(acv);atex.generateMipmaps=false;atex.minFilter=THREE.LinearFilter;
+  const mg=new THREE.BufferGeometry();mg.setAttribute('position',new THREE.Float32BufferAttribute(MP,3));mg.setAttribute('uv',new THREE.Float32BufferAttribute(MU,2));
+  mg.setAttribute('aS',new THREE.Float32BufferAttribute(MS,1));mg.setAttribute('aG',new THREE.Float32BufferAttribute(MG,1));
+  const vMeshMat=new THREE.ShaderMaterial({uniforms:{map:{value:atex},uGrow:{value:1},uDome:{value:0}},polygonOffset:true,polygonOffsetFactor:1,polygonOffsetUnits:1,
+    vertexShader:'attribute float aG;attribute float aS;uniform float uGrow;uniform float uDome;varying vec2 vU;varying float vS;void main(){vec3 p=position;p.y=mix(aG,'+GD+'.,uDome)+(p.y-aG)*uGrow;vU=uv;vS=aS;gl_Position=projectionMatrix*modelViewMatrix*vec4(p,1.);}',
+    fragmentShader:'uniform sampler2D map;varying vec2 vU;varying float vS;void main(){gl_FragColor=vec4(texture2D(map,vU).rgb*vS,1.);}'});
+  const vMesh=new THREE.Mesh(mg,vMeshMat);vMesh.visible=false;vMesh.frustumCulled=false;group.add(vMesh);
+  {const kt=new THREE.CanvasTexture(ktCv);kt.generateMipmaps=true;kt.minFilter=THREE.LinearMipmapLinearFilter;kt.anisotropy=4;
+   const kg=new THREE.BufferGeometry();kg.setAttribute('position',new THREE.Float32BufferAttribute(KP,3));kg.setAttribute('uv',new THREE.Float32BufferAttribute(KU,2));
+   kg.setAttribute('aS',new THREE.Float32BufferAttribute(KS,1));kg.setAttribute('aG',new THREE.Float32BufferAttribute(KG,1));
+   const km=new THREE.Mesh(kg,new THREE.ShaderMaterial({uniforms:{map:{value:kt},uGrow:vMeshMat.uniforms.uGrow,uDome:vMeshMat.uniforms.uDome},vertexShader:vMeshMat.vertexShader,fragmentShader:vMeshMat.fragmentShader}));
+   km.frustumCulled=false;vMesh.add(km)}
+  if(window.PF){const tc=document.createElement('canvas');tc.width=448;tc.height=252;const tx=tc.getContext('2d');
+    PF.ids.forEach((id,i)=>{ktPaint(tx,0,0,448,252,26,KTC[PF.crops[i]],RPAL[(i*2+1)%RPAL.length],2.2);PF.setThumb(id,tc.toDataURL('image/jpeg',.86))})}
+  /* Nét cọ của làng: một đối tượng riêng chỉ hiện khi bay; hướng nét theo mặt tường/mái trên màn hình, nhà mọc lên và ẩn nét ở mặt khuất đều tính trên card đồ họa, máy không phải tính lại mỗi khung */
+  const vg=new THREE.BufferGeometry();vg.setAttribute('position',new THREE.BufferAttribute(VPa,3));vg.setAttribute('aColor',new THREE.BufferAttribute(VCa,3));
+  vg.setAttribute('aTan',new THREE.BufferAttribute(VTa,3));vg.setAttribute('aNrm',new THREE.BufferAttribute(VNa,3));vg.setAttribute('aG',new THREE.BufferAttribute(VGa,1));
+  const vPU={uScale:mat.uniforms.uScale,uSize:mat.uniforms.uSize,uGrow:{value:1},uVis:{value:0},uAsp:{value:1},uCell:{value:PW/C},uDome:{value:0}};
+  const vPts=new THREE.Points(vg,new THREE.ShaderMaterial({transparent:true,depthWrite:false,blending:THREE.NormalBlending,uniforms:vPU,fragmentShader:mat.fragmentShader,
+    vertexShader:'attribute vec3 aColor;attribute vec3 aTan;attribute vec3 aNrm;attribute float aG;uniform float uScale;uniform float uSize;uniform float uGrow;uniform float uVis;uniform float uAsp;uniform float uCell;uniform float uDome;varying vec3 vC;varying vec2 vR;varying float vAl;'+
+      'void main(){vec3 p=position;p.y=mix(aG,'+GD+'.,uDome)+(p.y-aG)*uGrow;vec3 wp=(modelMatrix*vec4(p,1.)).xyz;'+
+      'if(dot(mat3(modelMatrix)*aNrm,cameraPosition-wp)<0.){gl_Position=vec4(2.,2.,2.,1.);gl_PointSize=0.;return;}'+
+      'vec4 mv=modelViewMatrix*vec4(p,1.);gl_Position=projectionMatrix*mv;vec4 c2=projectionMatrix*(modelViewMatrix*vec4(p+vec3(aTan.x,aTan.y*uGrow,aTan.z)*6.,1.));'+
+      'vec2 d=c2.xy/c2.w-gl_Position.xy/gl_Position.w;d.x*=uAsp;float a=atan(-d.y,d.x+1e-6);vR=vec2(cos(a),sin(a));'+
+      'gl_PointSize=clamp(uCell*uSize*2.25*uScale/-mv.z,1.2,64.);vC=aColor;vAl=uVis;}'}));
+  vPts.visible=false;vPts.frustumCulled=false;vPts.renderOrder=1;group.add(vPts);
+
+  let dots=false;
+  let mode='paint',T=null,ry=0,rx=0;const paintLook=new THREE.Vector3();
+  function resize(){const w=innerWidth,h=innerHeight,dpr=dprQ;renderer.setPixelRatio(dpr);renderer.setSize(w,h,false);
+    camera.aspect=w/h;const t=Math.tan(FOV*Math.PI/360),dH=PH/2/t,dW=PW/2/(t*camera.aspect);
+    if(mode!=='fly'&&mode!=='pano'){camera.fov=FOV;const port=camera.aspect<1;
+      /* Màn ngang: tranh phủ kín chiều cao (phóng hơn khung 5% để lúc nghiêng theo chuột không lộ góc), thanh menu nằm đè lên đáy tranh */
+      const bh=Math.min(h*.3,(document.querySelector('.bar').offsetHeight||70)+24),fr=(h-bh)/h,d=port?dH*1.5:dH*.95,cy=0;
+      camera.position.set(port?-PW*.1:0,cy,d);pD=d;pX=port?-PW*.1:0;EXT=port?0:Math.min(PW,Math.max(0,d*t*camera.aspect-PW/2+20));emin=-Math.min(1,.035/Math.max(EXT/PW,.001));if(!ext0){ext0=1;for(let n=0;n<NE;n++)et[n]=emin+Math.random()*(1-emin)}paintLook.set(port?-PW*.1:0,cy,0);camera.lookAt(paintLook);
+      mat.uniforms.uScale.value=h*dpr/(2*t)}
+    camera.updateProjectionMatrix()}
+  resize();addEventListener('resize',resize);
+  const fixed={};
+  function makeScatter(){const a=new Float32Array(N*3);for(let k=0;k<N;k++){const th=Math.random()*6.283,ps=Math.acos(2*Math.random()-1),rr=500+Math.random()*900;a[k*3]=Math.sin(ps)*Math.cos(th)*rr;a[k*3+1]=Math.sin(ps)*Math.sin(th)*rr*.62;a[k*3+2]=Math.cos(ps)*rr*.6}return a}
+  function makeGalaxy(){const a=new Float32Array(N*3);for(let k=0;k<N;k++){const lu=(col[k*3]*.3+col[k*3+1]*.59+col[k*3+2]*.11)/255,r=(Math.pow(Math.random(),.75)*.85+.15*(1-lu))*560,arm=k%4,t=arm*Math.PI/2+r*.011+(Math.random()-.5)*.5;
+    a[k*3]=Math.cos(t)*r*1.45;a[k*3+1]=Math.sin(t)*r*.42+(Math.random()-.5)*22;a[k*3+2]=Math.sin(t)*r*.7}return a}
+  const spinModes=new Set(['sphere','galaxy']),flowModes=new Set(['paint','sphere','fly','pano']);
+  /* Đường bay theo nét đỏ: làng, dọc tháp nhà thờ, vòng quanh xoáy lớn, trọn 360° quanh cây bách, lùi ra */
+  const FLY_DUR=32;let flyStart=0,curP=null,curL=null,FT=null;const look=new THREE.Vector3();
+  function buildFly(){
+    const V=(u,v,k)=>new THREE.Vector3(Math.sin((u-.5)*ANG)*Rw*k,(.5-v)*Hw,-Math.cos((u-.5)*ANG)*Rw*k),W=(u,v)=>new THREE.Vector3().fromArray(wallP(u,v,false,0));
+    const S=(r,l,y)=>new THREE.Vector3(SD[0]*r+SPp[0]*l,y,SD[2]*r+SPp[2]*l),ro=680,O=(deg,y)=>{const p=deg*Math.PI/180,s=Math.sin(p)*ro,c=Math.cos(p)*ro;return new THREE.Vector3(Cc.x+rgX*s+fwX*c,y,Cc.z+rgZ*s+fwZ*c)},Cl=y=>new THREE.Vector3(Cc.x,y,Cc.z);
+    const K=[[0,camera.position.clone(),paintLook.clone()],[3,S(20,70,-300),S(900,0,-650)],[5,S(400,0,-400),S(1020,0,-560)],[7,S(760,-10,-470),S(1020,0,-420)],
+      [9,S(870,120,-270),S(1020,0,-130)],[11,S(720,50,110),W(.55,.4)],[12.8,V(.42,.36,.25),W(.5,.33)],[14.4,V(.5,.13,.4),W(.5,.33)],
+      [16,V(.64,.3,.4),W(.5,.33)],[17.6,V(.53,.5,.38),W(.45,.48)],[19.2,O(50,-300),Cl(-360)],[20.6,O(0,-350),Cl(-410)],[22,O(-70,-250),Cl(-310)],
+      [23.4,O(-140,-100),Cl(-160)],[24.8,O(-210,30),Cl(-70)],[26.2,O(-280,300),Cl(220)],[27.6,O(-340,200),Cl(120)],[29,V(.5,.55,.1),W(.5,.5)],
+      [FLY_DUR,camera.position.clone(),paintLook.clone()]];
+    FT=K.map(k=>k[0]);curP=new THREE.CatmullRomCurve3(K.map(k=>k[1]),false,'centripetal');curL=new THREE.CatmullRomCurve3(K.map(k=>k[2]),false,'centripetal')}
+  const sm=(a,b,x)=>{const q=Math.min(1,Math.max(0,(x-a)/(b-a)));return q*q*(3-2*q)};
+  function leaveFly(){camera.fov=FOV;mat.uniforms.uSize.value=1;fadeMat.opacity=.24;status.textContent=N.toLocaleString('vi-VN')+(dots?' hạt sáng đang chảy':' nét cọ đang chảy');resize()}
+  const btns=[...document.querySelectorAll('[data-m]')];
+  function setMode(m,arr){if(spinModes.has(mode)&&!spinModes.has(m))ry=((ry+Math.PI)%(2*Math.PI)+2*Math.PI)%(2*Math.PI)-Math.PI;
+    if((mode==='fly'||mode==='pano')&&m!==mode){mode=m;leaveFly()}
+    if(m==='fly'&&mode!=='fly'){mode='paint';resize();buildFly();ph=0}
+    mode=m;document.body.dataset.mode=m;T=flowModes.has(m)?null:(arr||fixed[m]||(fixed[m]=m==='scatter'?makeScatter():makeGalaxy()));mark(m==='fly'?null:m,0)}
+  const stepBtns=[...document.querySelectorAll('[data-s]')];
+  function mark(m,st){btns.forEach(b=>b.classList.toggle('on',b.dataset.m===m));stepBtns.forEach(b=>b.classList.toggle('on',+b.dataset.s===st))}
+  /* Các bước: đoạn [bắt đầu, kết thúc] (giây) trên đường bay. Bấm bước nào thì camera bay nhanh tới đầu đoạn, rồi bay đoạn đó và dừng chờ */
+  const STEPS=[[0,7,'bay qua làng'],[7,11,'lên dọc tháp nhà thờ'],[11,17.6,'vòng quanh xoáy mây lớn'],[17.6,27.6,'quay trọn 360° quanh cây bách'],[0,FLY_DUR,'chuyến bay trọn 360°']];
+  let ph=0,phA=0,phB=0,phGo=false,lastT=0,wT=0,wV=0,wOn=false;
+  /* Toàn cảnh 360° trong làng: người xem đứng giữa phố làng, kéo để nhìn quanh, lăn chuột để phóng to; tự xoay chậm khi để yên */
+  let pb=0,pT=0,yaw=0,pitch=0,pfov=62,pend=null;const panoFrom=new THREE.Vector3(),panoLook=new THREE.Vector3(),drag={on:false,x:0,y:0,sx:0,sy:0,moved:false,idle:0,tm:0};
+  function goPano(){wOn=false;wV=0;if(mode==='pano'){pT=1;return mark('pano',0)}if(mode==='fly'){pend=goPano;return goStep(0)}
+    setMode('paint');panoFrom.copy(camera.position);panoLook.copy(paintLook);setMode('pano');pb=0;pT=1;yaw=ths;pitch=.18;status.textContent='toàn cảnh 360° trong làng';if(window.PF)PF.toast('Kéo để nhìn quanh · bấm vào khung tranh trên tường nhà để xem dự án',6000)}
+  window.SN={walk:()=>goPano(),home:()=>goStep(0)};
+  function goStep(i){wOn=false;wV=0;if(mode==='pano'){pT=0;pend=i?()=>goStep(i):null;mark(i?null:'paint',i);return}
+    if(i===0){if(mode!=='fly')return setMode('paint');phA=phB=ph<FLY_DUR/2?0:FLY_DUR;phGo=true;status.textContent='trở về bức tranh';mark('paint',0);return}
+    const st=STEPS[i-1];if(mode!=='fly')setMode('fly');phA=st[0];phB=st[1];phGo=Math.abs(ph-phA)>.3;status.textContent=st[2];mark(null,i)}
+  document.getElementById('modes').addEventListener('click',e=>{const b=e.target.closest('[data-m],[data-s]');if(!b)return;if(b.dataset.s)goStep(+b.dataset.s);else if(b.dataset.m==='paint')goStep(0);else if(b.dataset.m==='pano')goPano();else setMode(b.dataset.m)});
+  const mouse={x:0,y:0,nx:0,ny:0,in:false,hold:false};
+  const ray=new THREE.Raycaster(),plane=new THREE.Plane(new THREE.Vector3(0,0,1),0),hit=new THREE.Vector3(),ndc=new THREE.Vector2();
+  function toWorld(cx,cy){ndc.set(cx/innerWidth*2-1,-(cy/innerHeight)*2+1);ray.setFromCamera(ndc,camera);if(ray.ray.intersectPlane(plane,hit)){mouse.x=hit.x;mouse.y=hit.y}mouse.nx=ndc.x;mouse.ny=ndc.y}
+  let calm=0;
+  function burst(){calm=40;const RB=221;
+    if(mode==='fly'||mode==='pano'){camera.updateMatrixWorld();const cm=camera.matrixWorldInverse.elements,Fp=innerHeight/2/Math.tan(camera.fov*Math.PI/360),mpx=mouse.nx*innerWidth/2,mpy=mouse.ny*innerHeight/2;
+      for(let k=0;k<N;k++){const i=k*3,px=pos[i],py=pos[i+1],pz=pos[i+2],zc=cm[2]*px+cm[6]*py+cm[10]*pz+cm[14];if(zc>-20)continue;
+        const sc=Fp/-zc,dx=(cm[0]*px+cm[4]*py+cm[8]*pz+cm[12])*sc-mpx,dy=(cm[1]*px+cm[5]*py+cm[9]*pz+cm[13])*sc-mpy,d=Math.hypot(dx,dy)+1;if(d>RB)continue;const fz=(5+Math.random()*7)*(1-d/RB)*(reduce?.4:1)*.8/sc,ax=dx/d*fz,ay=dy/d*fz,az=(Math.random()-.5)*fz*1.2;
+        vel[i]+=cm[0]*ax+cm[1]*ay+cm[2]*az;vel[i+1]+=cm[4]*ax+cm[5]*ay+cm[6]*az;vel[i+2]+=cm[8]*ax+cm[9]*ay+cm[10]*az}return}
+    for(let k=0;k<N;k++){const i=k*3,dx=pos[i]-mouse.x,dy=pos[i+1]-mouse.y,d=Math.hypot(dx,dy)+1;if(d>RB)continue;const f=(5+Math.random()*7)*(1-d/RB)*(reduce?.4:1);vel[i]+=dx/d*f;vel[i+1]+=dy/d*f;vel[i+2]+=(Math.random()-.5)*f*1.2}}
+  /* tìm khung tranh dưới con trỏ: chiếu tâm từng khung lên màn hình (có tính nhà đang mọc và chỗ đứng giữa làng), chọn khung gần nhất quay mặt về phía người xem */
+  const tv=new THREE.Vector3();
+  function pickFrame(cx,cy){const gr=vMeshMat.uniforms.uGrow.value;if(!vMesh.visible||gr<.6||!FR.length)return null;const dm=DOME?1:0,Fp=innerHeight/2/Math.tan(camera.fov*Math.PI/360),cp=camera.position;let best=null,bd=1e9;
+    for(const f of FR){const X=f.x-VC0[0]*dm,Y=(dm?GD:f.g)+f.ly*gr,Z=f.z-VC0[1]*dm,dx=cp.x-X,dz=cp.z-Z,dl=Math.hypot(dx,cp.y-Y,dz),fc=(dx*f.n[0]+dz*f.n[2])/dl;if(fc<=.08)continue;
+      tv.set(X,Y,Z).applyMatrix4(camera.matrixWorldInverse);if(tv.z>-12)continue;const sc=Fp/-tv.z,px=innerWidth/2+tv.x*sc,py=innerHeight/2-tv.y*sc;
+      if(Math.abs(cx-px)<f.hw*sc*Math.max(.3,fc)+6&&Math.abs(cy-py)<f.hh*gr*sc+6&&-tv.z<bd&&!hid(cp,X,Y,Z,f.hs,dm,gr)){bd=-tv.z;best=f.pid}}return best}
+  /* khung bị nhà khác che thì không chọn: đoạn từ mắt tới tâm khung cắt khối nhà nào (tính trong hệ trục của nhà đó) là bị che */
+  function hid(cp,X,Y,Z,own,dm,gr){for(const it of VIL){if(it===own||it.t!=="house")continue;const hx=it.x-VC0[0]*dm,hz=it.z-VC0[1]*dm,by=dm?GD:it.g,cA=Math.cos(it.A),sA=Math.sin(it.A);
+      const ox=cp.x-hx,oz=cp.z-hz,ex=X-hx,ez=Z-hz,o=[cA*ox-sA*oz,cp.y-by,sA*ox+cA*oz],e=[cA*ex-sA*ez,Y-by,sA*ex+cA*ez],lo=[-it.w/2,0,-it.d/2],hi=[it.w/2,(it.h+it.rh)*gr,it.d/2];let t0=0,t1=.97,ok=true;
+      for(let k=0;k<3&&ok;k++){const dd=e[k]-o[k];if(Math.abs(dd)<1e-6){if(o[k]<lo[k]||o[k]>hi[k])ok=false;continue}let a=(lo[k]-o[k])/dd,b=(hi[k]-o[k])/dd;if(a>b){const q=a;a=b;b=q}t0=Math.max(t0,a);t1=Math.min(t1,b);if(t0>t1)ok=false}
+      if(ok)return true}return false}
+  cv.addEventListener('pointermove',e=>{toWorld(e.clientX,e.clientY);mouse.in=true;if(window.PF){if(mode==='pano'&&!drag.moved&&!mouse.hold)PF.hover(pickFrame(e.clientX,e.clientY),e.clientX,e.clientY);else PF.hover(null)}
+    if(drag.on&&mode==='pano'&&!mouse.hold){const dx=e.clientX-drag.x,dy=e.clientY-drag.y;drag.x=e.clientX;drag.y=e.clientY;
+      if(Math.abs(e.clientX-drag.sx)+Math.abs(e.clientY-drag.sy)>6)drag.moved=true;yaw-=dx*.0045*pfov/62;pitch=Math.max(-.45,Math.min(1.25,pitch+dy*.0035))}});
+  cv.addEventListener('wheel',e=>{if(mode!=='pano')return;e.preventDefault();pfov=Math.max(38,Math.min(85,pfov+e.deltaY*.03))},{passive:false});
+  /* Lăn chuột để chuyển cảnh: lăn xuống bay tới theo đường bay, lăn lên lùi lại; lùi hết về đầu hoặc bay hết đường thì trở về bức tranh. Nút đang sáng đổi theo cảnh đang tới.
+     Lăn có quán tính: mỗi nấc chỉ dời điểm đích (wT); máy quay tăng tốc, giảm tốc êm về đích, tốc độ tối đa gần bằng lúc bay trọn 360°, nên lăn từng nấc vẫn trôi liền mạch */
+  addEventListener('wheel',e=>{if(e.ctrlKey||document.body.classList.contains('lock'))return;e.preventDefault();if(mode==='pano')return;let d=e.deltaY*(e.deltaMode===1?33:e.deltaMode===2?600:1)*.008;d=Math.max(-1,Math.min(1,d));if(!d)return;
+    if(mode!=='fly'){if(d<0)return;setMode('fly');ph=0;wV=0;wOn=false}
+    if(!wOn){wT=ph;wOn=true}wT=Math.max(0,Math.min(FLY_DUR,wT+d));phGo=false;phB=ph;
+    const k=STEPS.slice(0,4).findIndex(q=>wT>=q[0]&&wT<q[1]);if(wT>0&&wT<FLY_DUR){mark(null,k+1);status.textContent=k>=0?STEPS[k][2]:'trở về bức tranh'}},{passive:false});
+  cv.addEventListener('pointerleave',()=>{if(!mouse.hold)mouse.in=false;if(window.PF)PF.hover(null)});
+  cv.addEventListener('pointerdown',e=>{cv.setPointerCapture(e.pointerId);toWorld(e.clientX,e.clientY);mouse.in=true;
+    if(mode==='pano'){drag.on=true;drag.moved=false;drag.x=drag.sx=e.clientX;drag.y=drag.sy=e.clientY;clearTimeout(drag.tm);drag.tm=setTimeout(()=>{if(drag.on&&!drag.moved)mouse.hold=true},380)}else mouse.hold=true});
+  const up=e=>{if(window.PF&&mode==='pano'&&drag.on&&!drag.moved&&!mouse.hold&&e&&e.clientX!=null){const p=pickFrame(e.clientX,e.clientY);if(p){PF.hover(null);PF.open(p)}}drag.on=false;drag.idle=performance.now()+3000;clearTimeout(drag.tm);if(mouse.hold){mouse.hold=false;burst()}};
+  cv.addEventListener('pointerup',up);cv.addEventListener('pointercancel',up);
+  /* Độ phân giải tự điều chỉnh: đo thời gian mỗi khung trong khoảng 1 giây; chậm (dưới ~48 khung/giây) thì hạ một bậc, nhanh đều (trên ~70) trong 3 giây thì nâng lại */
+  /* Hạ độ phân giải tới mức thấp nhất mà vẫn chậm thì ẩn bớt 1/4 rồi 1/2 số hạt (nét còn lại phóng to bù để tranh vẫn kín); máy nhanh lại thì bật lại hạt trước, rồi mới nâng độ phân giải */
+  let ftS=0,ftN=0,fastW=0,thin=0;const THK=[1,1.15,1.41];
+  function tuneRes(ms){if(ms>100)return;ftS+=ms;if(++ftN<60)return;const av=ftS/ftN;ftS=ftN=0;
+    const lv=DPRL.filter(x=>x<=dprMax),i=lv.indexOf(dprQ);
+    if(av>21){fastW=0;if(i<lv.length-1){dprQ=lv[i+1];resize()}else if(thin<2){thin++;mat.uniforms.uThin.value=THK[thin]}}
+    else if(av<14.3&&(thin>0||i>0)){if(++fastW>=3){fastW=0;if(thin>0){thin--;mat.uniforms.uThin.value=THK[thin]}else{dprQ=lv[i-1];resize()}}}else fastW=0}
+  const A=geo.attributes,Rs=360,flowSpeed=reduce?.03:.1;
+  /* Nhẹ máy: khi bay/toàn cảnh, vị trí hạt chỉ tính lại mỗi 2 khung hình (máy quay vẫn chạy từng khung) */
+  let fcount=0,lastNEa=-1,fullUp=3,fsPrev=-1,stab=0;
+  function frame(){
+    const now=performance.now(),fl=mode==='fly'||mode==='pano';let fs=0,bv=0;
+    if(lastT)tuneRes(now-lastT);const dt=Math.min(.05,(now-(lastT||now))/1000);lastT=now;
+    if(mode==='pano'){const sp=dt/2.4;pb=pT>pb?Math.min(pT,pb+sp):Math.max(pT,pb-sp);
+      if(pT===0&&pb<=0){setMode('paint');if(pend){const fn=pend;pend=null;fn()}requestAnimationFrame(frame);return}
+      if(!drag.on&&now>drag.idle&&!reduce)yaw+=dt*.09;
+      const e=sm(0,1,pb),cp=Math.cos(pitch);camera.position.copy(panoFrom).multiplyScalar(1-e);
+      look.set(Math.sin(yaw)*cp*1000,Math.sin(pitch)*1000,-Math.cos(yaw)*cp*1000).multiplyScalar(e).addScaledVector(panoLook,1-e);camera.lookAt(look);camera.updateMatrixWorld();
+      fs=e;bv=sm(.35,.9,pb);camera.fov=FOV+(pfov-FOV)*e;camera.updateProjectionMatrix();
+      mat.uniforms.uScale.value=innerHeight*renderer.getPixelRatio()/(2*Math.tan(camera.fov*Math.PI/360));mat.uniforms.uSize.value=1+1.2*e;fadeMat.opacity=.24+.18*e;mat.uniforms.uDome.value=e*e;mat.uniforms.uAsp.value=camera.aspect}
+    if(mode==='fly'){if(wOn){const des=Math.max(-1.2,Math.min(1.2,(wT-ph)*1.5));wV+=(des-wV)*Math.min(1,dt*3.5);ph=Math.max(0,Math.min(FLY_DUR,ph+wV*dt));
+        if(Math.abs(wT-ph)<.004&&Math.abs(wV)<.03){ph=wT;wV=0;wOn=false}phB=ph}
+      else if(phGo){const d=phA-ph,v=dt*5*(.3+Math.min(1,Math.abs(d)/2));if(Math.abs(d)<=v){ph=phA;phGo=false}else ph+=Math.sign(d)*v}
+      else{const d=phB-ph;if(d>0)ph=Math.min(phB,ph+dt*Math.min(1,.2+d/1.5))}
+      if(!phGo&&!wOn&&ph===phB&&(phB<=0||phB>=FLY_DUR)){setMode('paint');if(pend){const fn=pend;pend=null;fn()}requestAnimationFrame(frame);return}
+      const ft=ph;
+      let j=0;while(j<FT.length-2&&ft>FT[j+1])j++;let q=(ft-FT[j])/(FT[j+1]-FT[j]);if(j===0)q=q*q;else if(j===FT.length-2)q=1-(1-q)*(1-q);
+      const p=(j+q)/(FT.length-1);curP.getPoint(p,camera.position);curL.getPoint(p,look);camera.lookAt(look);camera.updateMatrixWorld();
+      fs=sm(0,3,ft)*(1-sm(FLY_DUR-3.2,FLY_DUR-.2,ft));bv=sm(2.4,4.2,ft)*(1-sm(FLY_DUR-4.5,FLY_DUR-2.8,ft));
+      const fb=sm(0,2.5,ft)*(1-sm(FLY_DUR-3,FLY_DUR,ft));camera.fov=FOV+20*fb;camera.updateProjectionMatrix();
+      mat.uniforms.uScale.value=innerHeight*renderer.getPixelRatio()/(2*Math.tan(camera.fov*Math.PI/360));mat.uniforms.uSize.value=1+1.2*fb;fadeMat.opacity=.24+.18*fb}
+    const t=now/1000,hold=mouse.hold,hx=mouse.x,hy=mouse.y,swirl=mouse.in&&!hold,
+      cm=camera.matrixWorldInverse.elements,Fp=innerHeight/2/Math.tan(camera.fov*Math.PI/360),mpx=mouse.nx*innerWidth/2,mpy=mouse.ny*innerHeight/2,R2=195,flow=flowModes.has(mode),sph=mode==='sphere';
+    DOME=mode==='pano';extK=fs+(1-fs)*EXT/PW;emin=-Math.min(1,.035/Math.max(extK,.001));const eP=-Math.min(1,.035/Math.max(EXT/PW,.001)),NEa=EXT>0?Math.min(NE,Math.ceil(2*Nm*EXT*(1-eP)/PW)):0;
+    /* Giữ chuột: chỉ hạt trong bán kính RH quanh con trỏ xoay và tụ thành vòng tròn nhỏ bán kính RR; phần còn lại của tranh đứng yên */
+    /* vùng xoáy khi di chuột và vùng tụ khi giữ chuột đều phóng to 30% (trước: xoáy 150/140, tụ 120, vòng 30, bung 170) */
+    const RH=156,RR=39,RS=182;
+    const k=flow?(calm>0?.04:.09):.035,damp=hold?.88:flow?(calm>0?.86:.78):.87;if(calm>0)calm--;
+    const skip=fl&&(++fcount&1)===1;
+    /* Hạt không thấy thì không tính và không vẽ: hạt đã chậm lại mà nằm ngoài khung nhìn (nới 30%) hoặc sau lưng máy quay thì ẩn hẳn và đứng yên; máy quay quay tới thì hiện lại và chảy tiếp.
+       Chỉ bật khi cảnh đã đứng yên (độ chuyển tranh sang không gian 3D không đổi) khoảng 1,5 giây, để mọi hạt kịp chảy về đúng chỗ trên vách rồi mới bị ẩn. */
+    if(Math.abs(fs-fsPrev)<1e-4)stab++;else stab=0;fsPrev=fs;
+    const cull=fl&&fs>0&&stab>90,cTy=Math.tan(camera.fov*Math.PI/360)*1.3,cTx=cTy*camera.aspect;
+    if(!skip)for(let n=0;n<N;n++){const i=n*3;if(thin&&TH[n]>=4-thin){alp[n]=0;continue}
+      if(cull&&Math.abs(vel[i])+Math.abs(vel[i+1])+Math.abs(vel[i+2])<.6){const qx=pos[i],qy=pos[i+1],qz=pos[i+2],zc=cm[2]*qx+cm[6]*qy+cm[10]*qz+cm[14];
+        if(zc>-5){alp[n]=0;continue}const lim=-zc;if(Math.abs(cm[0]*qx+cm[4]*qy+cm[8]*qz+cm[12])>lim*cTx||Math.abs(cm[1]*qx+cm[5]*qy+cm[9]*qz+cm[13])>lim*cTy){alp[n]=0;continue}}
+      let tx,ty,tz,born=false;
+      if(n<NE){if(fs===0&&n<NE-NEa){alp[n]=0;continue}const side=n&1?1:-1;age[n]++;let g=extSrc(n);
+        et[n]+=side*EFX[g]*ESP[g]*flowSpeed/sw*(fs+(1-fs)*PW/Math.max(EXT,200));ev[n]+=EFY[g]*ESP[g]*flowSpeed/sh;
+        if(age[n]>life[n]||et[n]<emin||et[n]>1+EOV||ev[n]<0||ev[n]>=1){spawnExt(n);born=true}
+        g=extSrc(n);const a=age[n];col[i]=ED[g*4];col[i+1]=ED[g*4+1];col[i+2]=ED[g*4+2];if(fs>0&&EHS[g]!==1){const h=1+(EHS[g]-1)*sm(0,.4,fs);col[i]=Math.min(255,col[i]*h);col[i+1]=Math.min(255,col[i+1]*h);col[i+2]=Math.min(255,col[i+2]*h)}ang[n]=EA[g];
+        alp[n]=255*Math.max(0,Math.min(1,a/24,(life[n]-a)/24,Math.max(0,1-et[n]/emin),(1+EOV-et[n])/(2*EOV)))*(n>=NE-NEa?1:bv*fs);
+        tx=side*(PW/2+et[n]*EXT);ty=(.5-ev[n])*PH;tz=EZ[g]+ESKZ[g]*.2;
+        if(fs>0){const o=wallA(side*(ANG/2+et[n]*(Math.PI-ANG/2)),ev[n],EZF[g]+ESKZ[g]);tx+=(o[0]-tx)*fs;ty+=(o[1]-ty)*fs;tz+=(o[2]-tz)*fs}}
+      else{
+      let gi=(fv[n]|0)*sw+(fu[n]|0);const bg=grp[n]===2,MX=bg?EFX:FX,MY=bg?EFY:FY,MS=bg?ESP:SP,MD=bg?ED:D;let gw=bg?(fv[n]|0)*EW+sw+(fu[n]|0):gi;
+      /* nền sau cây trôi chậm, để hạt không dồn về một phía mà để lộ khe tối ở mép vùng cây */const fsp=bg?.15:1;let nu=fu[n]+MX[gw]*MS[gw]*flowSpeed*fsp;const nv=fv[n]+MY[gw]*MS[gw]*flowSpeed*fsp;age[n]++;
+      /* hạt trời chạm cây bách thì đi xuyên ra phía bên kia cây rồi trôi tiếp, để sau cây không bị thưa hạt thành dải tối */
+      if(!grp[n]&&nv>=0&&nv<sh&&nu>=0&&nu<sw){const row=(nv|0)*sw;if(CY[row+(nu|0)]){const dr=nu>=fu[n]?1:-1;let x=nu|0;while(x>=0&&x<sw&&CY[row+x])x+=dr;if(x>=0&&x<sw){nu=x+Math.random()*.9*dr+(dr<0?.99:0);born=true}}}
+      if(age[n]>life[n]||nu<0||nu>=sw||nv<0||nv>=sh||CY[(nv|0)*sw+(nu|0)]!==(grp[n]?1:0)||(bk[n]&&nu<.4*sw)){spawn(n);born=true}else{fu[n]=nu;fv[n]=nv}
+      gi=(fv[n]|0)*sw+(fu[n]|0);gw=bg?(fv[n]|0)*EW+sw+(fu[n]|0):gi;
+      /* nền sau cây: khi xem tranh mang màu xanh của chính cây (lấp khe hở cạnh cây), khi bay chuyển dần sang màu trời đã vẽ lại */if(bg){const m=sm(0,.15,fs),g4=gw*4,d4=gi*4;col[i]=D[d4]+(ED[g4]-D[d4])*m;col[i+1]=D[d4+1]+(ED[g4+1]-D[d4+1])*m;col[i+2]=D[d4+2]+(ED[g4+2]-D[d4+2])*m}else{col[i]=MD[gw*4];col[i+1]=MD[gw*4+1];col[i+2]=MD[gw*4+2];if(fs>0&&CHS[gi]>=0){const s4=CHS[gi]*4,m=sm(0,.4,fs);col[i]+=(D[s4]-col[i])*m;col[i+1]+=(D[s4+1]-col[i+1])*m;col[i+2]+=(D[s4+2]-col[i+2])*m}}{const hv=bg?EHS[gw]:HS[gi];if(fs>0&&hv!==1&&grp[n]!==1){const h=1+(hv-1)*sm(0,.4,fs);col[i]=Math.min(255,col[i]*h);col[i+1]=Math.min(255,col[i+1]*h);col[i+2]=Math.min(255,col[i+2]*h)}}ang[n]=bg?EA[gw]:FA[gw];
+      const a=age[n];alp[n]=flow?255*Math.max(0,Math.min(1,a/24,(life[n]-a)/24)):255;if(EXT>0&&fs<1&&!grp[n]){const eu=Math.min(1,Math.min(fu[n],sw-fu[n])/(.035*sw));alp[n]*=1-(1-eu)*(1-fs)}if(fl&&bk[n]&&!grp[n])alp[n]*=bv;
+      if(!flow){tx=T[i];ty=T[i+1];tz=T[i+2]}
+      else if(sph){const lon=(fu[n]/sw-.5)*Math.PI*2,lat=(.5-fv[n]/sh)*Math.PI*.92,cl=Math.cos(lat);tx=cl*Math.sin(lon)*Rs;ty=Math.sin(lat)*Rs;tz=cl*Math.cos(lon)*Rs}
+      else{tx=(fu[n]/sw-.5)*PW;ty=(.5-fv[n]/sh)*PH;tz=bg?EZ[gw]+ESKZ[gw]*.2:Z[gi]+SKZ[gi]*.2;
+        /* cây nổi lên trước nên co lại theo phối cảnh, để trên màn hình vẫn nằm đúng chỗ trong tranh, không lộ khe hở */if(grp[n]===1){const s=(pD-tz)/pD;tx=pX+(tx-pX)*s;ty*=s}
+        if(fs>0){let fx,fy,fz;
+          if(grp[n]===1){const yy=fv[n]|0,mn=rmin[yy],w=Math.max(1,rmax[yy]-mn);let ph=((fu[n]-mn)/w*2-1)*1.5708;if(n&1)ph=3.1416-ph;
+            const rad=w/sw*Ww*.225,s=Math.sin(ph)*rad+((mn+w/2)/sw-cu)*Ww*.45,c=Math.cos(ph)*Math.min(rad,140);const cf=DOME?1.5:1;fx=(Cc.x+rgX*s+fwX*c)*cf;fy=DOME?GD+(1-fv[n]/sh)*1500:(.5-fv[n]/sh)*Hw*.55;fz=(Cc.z+rgZ*s+fwZ*c)*cf}
+          else{const o=wallP(fu[n]/sw,fv[n]/sh,grp[n]?0:bk[n],bg?EZF[gw]+ESKZ[gw]:ZF[gi]+SKZ[gi]);fx=o[0];fy=o[1];fz=o[2]}
+          tx+=(fx-tx)*fs;ty+=(fy-ty)*fs;tz+=(fz-tz)*fs}}
+      }
+      let px=pos[i],py=pos[i+1],pz=pos[i+2];
+      if(born&&flow&&!hold&&calm===0){pos[i]=tx;pos[i+1]=ty;pos[i+2]=tz;vel[i]=vel[i+1]=vel[i+2]=0;continue}
+      let vx=vel[i]+(tx-px)*k,vy=vel[i+1]+(ty-py)*k,vz=vel[i+2]+(tz-pz)*k;
+      if(fl){if(hold||swirl){const zc=cm[2]*px+cm[6]*py+cm[10]*pz+cm[14];if(zc<-20){
+        const sc=Fp/-zc,dx=(cm[0]*px+cm[4]*py+cm[8]*pz+cm[12])*sc-mpx,dy=(cm[1]*px+cm[5]*py+cm[9]*pz+cm[13])*sc-mpy,d=Math.hypot(dx,dy)+.01,w=.8/sc;let ax=0,ay=0;
+        if(hold){if(d<RH){const f=1-d/RH,pr=(d-RR)*.06;ax=(-dx/d*pr+dy/d*1.3)*f;ay=(-dy/d*pr-dx/d*1.3)*f;vx-=(tx-px)*k*f;vy-=(ty-py)*k*f;vz-=(tz-pz)*k*f}}else if(d<RS){const q=1-d/RS;ax=(-dy/d*3.2+dx/d*1.1)*q;ay=(dx/d*3.2+dy/d*1.1)*q}
+        vx+=(cm[0]*ax+cm[1]*ay)*w;vy+=(cm[4]*ax+cm[5]*ay)*w;vz+=(cm[8]*ax+cm[9]*ay)*w}}}
+      else if(hold){const dx=hx-px,dy=hy-py,d=Math.hypot(dx,dy)+.01;if(d<RH){const f=1-d/RH,ux=dx/d,uy=dy/d,pr=(d-RR)*.06;vx+=(ux*pr-uy*1.3)*f-(tx-px)*k*f;vy+=(uy*pr+ux*1.3)*f-(ty-py)*k*f;vz-=pz*.02*f}}
+      else if(swirl){const dx=px-hx,dy=py-hy;if(dx<R2&&dx>-R2&&dy<R2&&dy>-R2){const d=Math.hypot(dx,dy)+.01;if(d<R2){const f=1-d/R2;vx+=(-dy/d*3.2+dx/d*1.1)*f;vy+=(dx/d*3.2+dy/d*1.1)*f}}}
+      vx*=damp;vy*=damp;vz*=damp;vel[i]=vx;vel[i+1]=vy;vel[i+2]=vz;pos[i]=px+vx;pos[i+1]=py+vy;pos[i+2]=pz+vz}
+    {/* làng: chỉ đổi vài tham số, phần còn lại card đồ họa tự tính */const gw2=sm(.2,1,fs),vis=sm(.2,.6,fs),dm=DOME?1:0;vMesh.visible=gw2>.01;vPts.visible=vis>.004;vMeshMat.uniforms.uGrow.value=gw2;vPU.uGrow.value=gw2;
+      vMesh.position.set(-VC0[0]*dm,0,-VC0[1]*dm);vPts.position.copy(vMesh.position);vMeshMat.uniforms.uDome.value=dm;vPU.uDome.value=dm;if(!DOME)mat.uniforms.uDome.value=0;vPU.uVis.value=vis;vPU.uAsp.value=camera.aspect}
+    if(!skip){/* chỉ gửi từ hạt đầu tiên đang dùng; gửi đủ khi đang bay, khi số hạt hai bên vừa đổi, hoặc vài khung đầu */const n0=fs===0&&NEa===lastNEa&&fullUp<=0?NE-NEa:0;if(NEa!==lastNEa||fs>0)fullUp=3;else fullUp--;lastNEa=NEa;
+      for(const [nm,sz] of [['position',3],['aColor',3],['aAngle',1],['aAlpha',1]]){const at=A[nm];at.updateRange.offset=n0*sz;at.updateRange.count=(N-n0)*sz;at.needsUpdate=true}}mat.uniforms.uTime.value=reduce?0:t;
+    const tx=fl?0:mouse.nx*.03,ty=fl?0:-mouse.ny*.02;
+    if(spinModes.has(mode))ry+=reduce?0:.004;else ry+=(tx-ry)*.04;
+    rx+=((spinModes.has(mode)?ty+.18:ty)-rx)*.04;group.rotation.y=ry;group.rotation.x=rx;
+    if(dots)renderer.render(fadeScene,fadeCam);else renderer.clear();
+    renderer.render(scene,camera);requestAnimationFrame(frame)}
+  requestAnimationFrame(frame);
+}
+}
+</script>
+</body></html>
